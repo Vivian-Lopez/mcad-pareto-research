@@ -36,6 +36,7 @@ import math
 from pathlib import Path
 import sqlite3
 import sys
+from line_profiler import profile
 
 try:
     import numpy as np
@@ -92,7 +93,7 @@ def measurement(conn, paths):
         raise ValueError(f"Stored cost disagrees with the historical hourly rate at M={paths:,}.")
     return row
 
-
+@profile
 def fit_model(name, paths, values):
     """Return predict(M) -> (mean, optional SD), plus fit details; probes only."""
     if len(paths) < 2:
