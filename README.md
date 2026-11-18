@@ -16,6 +16,23 @@ A research framework for measuring how simulation engines, automatic differentia
 
 Native engines require optional builds. AD support varies by engine; Rust local-volatility prices require further validation. CUDA is an optional experimental path. See [engine support](#engines) and [limitations](#research-report-and-limitations).
 
+## Interactive portfolio demo
+
+The frontend can explore a committed snapshot of **189 historical measured runs**
+without Flask, Python or SQLite. It includes matched engine/AD comparisons,
+workload scaling, a benchmark matrix, historical cloud-cost estimates and run
+details. It never executes or simulates new benchmark measurements.
+
+```sh
+cd frontend
+npm ci
+npm run dev:demo
+```
+
+`npm run dev` retains the original live API mode; production builds default to the
+recorded demo. See [DEPLOYMENT.md](DEPLOYMENT.md) for the exact free Cloudflare Pages
+setup, verification commands, data provenance and snapshot limitations.
+
 ## Selected research findings
 
 These are measurements from the evaluated workloads and environments, not general backend or cloud guarantees. `M` denotes simulated paths and `N` time steps.

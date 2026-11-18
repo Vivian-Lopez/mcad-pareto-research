@@ -104,7 +104,7 @@ function colLabel(col: MatrixColumn): string {
                 ? `${Number(M) / 1_000}k`
                 : String(M)
         : "?";
-    const adShort = col.ad_mode === "none" ? "" : ` / ${col.ad_mode.slice(0, 3)}`;
+    const adShort = col.ad_mode === "none" || col.ad_mode === "all" ? "" : ` / ${col.ad_mode.slice(0, 3)}`;
     return `${mStr}${adShort}`;
 }
 
@@ -113,7 +113,7 @@ function colTooltip(col: MatrixColumn): string {
     const params = Object.entries(col.config)
         .map(([k, v]) => `${k}=${v}`)
         .join(", ");
-    return `${params}, ad_mode=${col.ad_mode}`;
+    return col.ad_mode === "all" ? `${params}; AD modes are shown in rows` : `${params}, ad_mode=${col.ad_mode}`;
 }
 
 /** Row label: "JAX / forward" */
@@ -325,7 +325,7 @@ interface MatrixTableProps {
     onSelectCol: (idx: number) => void;
 }
 
-function MatrixTable({ matrix, view, sortMode, selectedColIdx, onSelectCol }: MatrixTableProps) {
+export function MatrixTable({ matrix, view, sortMode, selectedColIdx, onSelectCol }: MatrixTableProps) {
     const { columns, rows } = matrix;
 
     // For each column, find best and worst performing row (by sortValue)
@@ -365,9 +365,11 @@ function MatrixTable({ matrix, view, sortMode, selectedColIdx, onSelectCol }: Ma
                             Engine / AD
                         </TableCell>
                         {columns.map((col, ci) => (
-                            <Tooltip key={col.col_key} title={colTooltip(col)} placement="top" arrow>
+                            <Tooltip key={col.col_key} title={colTooltip(col)} describeChild placement="top" arrow>
                                 <TableCell
                                     align="center"
+                                    tabIndex={0}
+                                    onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onSelectCol(ci === selectedColIdx ? -1 : ci); } }}
                                     onClick={() => onSelectCol(ci === selectedColIdx ? -1 : ci)}
                                     sx={{
                                         fontWeight: 700,
