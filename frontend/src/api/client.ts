@@ -1,6 +1,8 @@
 import axios from "axios";
+import { IS_DEMO } from "../config";
+import { fetchDemoDataset, buildDemoMatrix, settingsKey, environmentKey } from "./demo";
 
-const client = axios.create({
+const client = /* @__PURE__ */ axios.create({
     baseURL: "/api",
     headers: { "Content-Type": "application/json" },
     timeout: 120_000, // runs can take a while
@@ -55,11 +57,23 @@ export interface EngineInfo {
 }
 
 export async function fetchWorkloads(): Promise<Record<string, WorkloadInfo>> {
+    if (IS_DEMO) {
+        const { runs } = await fetchDemoDataset();
+        return Object.fromEntries([...new Set(runs.map(r => r.workload_type))].map(workload_type =>
+            [workload_type, { label: workload_type.replace(/_/g, " "), workload_type, schema: [] }]));
+    }
     const res = await client.get<Record<string, WorkloadInfo>>("/workloads");
     return res.data;
 }
 
 export async function fetchEngines(): Promise<Record<string, EngineInfo>> {
+    if (IS_DEMO) {
+        const { runs } = await fetchDemoDataset();
+        return Object.fromEntries([...new Set(runs.map(r => r.engine))].map(name => [name, {
+            name, supported_workloads: [...new Set(runs.filter(r => r.engine === name).map(r => r.workload_type))],
+            supported_ad_modes: [...new Set(runs.filter(r => r.engine === name).map(r => r.ad_mode))],
+        }]));
+    }
     const res = await client.get<Record<string, EngineInfo>>("/engines");
     return res.data;
 }
@@ -67,11 +81,17 @@ export async function fetchEngines(): Promise<Record<string, EngineInfo>> {
 export async function submitRun(
     payload: SimulationRequest
 ): Promise<{ id: string; status: string }> {
+    if (IS_DEMO) throw new Error("This demo explores historical measurements. Live execution is available in local API mode.");
     const res = await client.post<{ id: string; status: string }>("/runs", payload);
     return res.data;
 }
 
 export async function pollRun(runId: string): Promise<RunStatus> {
+    if (IS_DEMO) {
+        const run = (await fetchDemoDataset()).runs.find(r => r.id === runId);
+        if (!run) throw new Error("Recorded run not found.");
+        return run;
+    }
     const res = await client.get<RunStatus>(`/runs/${runId}`);
     return res.data;
 }
@@ -80,6 +100,10 @@ export async function fetchRuns(
     limit = 50,
     filters?: { workload_type?: string; engine?: string; status?: string }
 ): Promise<RunStatus[]> {
+    if (IS_DEMO) return (await fetchDemoDataset()).runs.filter(r =>
+        (!filters?.workload_type || r.workload_type === filters.workload_type) &&
+        (!filters?.engine || r.engine === filters.engine) &&
+        (!filters?.status || r.status === filters.status)).slice(0, limit);
     const params = new URLSearchParams({ limit: String(limit) });
     if (filters?.workload_type) params.set("workload", filters.workload_type);
     if (filters?.engine) params.set("engine", filters.engine);
@@ -99,6 +123,16 @@ export interface SummaryResponse {
 }
 
 export async function fetchSummary(): Promise<SummaryResponse> {
+    if (IS_DEMO) {
+        const { runs } = await fetchDemoDataset();
+        const countBy = (key: "engine" | "workload_type") => runs.reduce<Record<string, number>>((counts, run) => {
+            counts[run[key]] = (counts[run[key]] ?? 0) + 1;
+            return counts;
+        }, {});
+        return { total: runs.length, completed: runs.length, pending: 0, failed: 0,
+            fastest_ms: Math.min(...runs.map(r => r.mean_runtime_ms!)),
+            by_engine: countBy("engine"), by_workload: countBy("workload_type") };
+    }
     const res = await client.get<SummaryResponse>("/summary");
     return res.data;
 }
@@ -111,6 +145,11 @@ export interface Capabilities {
 }
 
 export async function fetchCapabilities(): Promise<Capabilities> {
+    if (IS_DEMO) {
+        const { runs } = await fetchDemoDataset();
+        return { cpu: runs.some(r => r.engine === "cpu"), jax: runs.some(r => r.engine === "jax"),
+            cpp: runs.some(r => r.engine === "cpp"), cuda: false };
+    }
     const res = await client.get<Capabilities>("/capabilities");
     return res.data;
 }
@@ -169,6 +208,14 @@ export async function fetchCompareMatrix(params: {
     engines?: string[];
     baseline?: string;
 }): Promise<BenchmarkMatrix> {
+    if (IS_DEMO) {
+        const matches = (await fetchDemoDataset()).runs.filter(r => r.workload_type === params.workload);
+        const first = matches[0];
+        const runs = first ? matches.filter(r => r.demo_experiment === first.demo_experiment &&
+            settingsKey(r) === settingsKey(first) && environmentKey(r) === environmentKey(first) &&
+            (!params.engines?.length || params.engines.includes(r.engine))) : [];
+        return buildDemoMatrix(runs, params.baseline ?? "cpu/none");
+    }
     const query = new URLSearchParams({ workload: params.workload });
     if (params.engines?.length) query.set("engines", params.engines.join(","));
     if (params.baseline) query.set("baseline", params.baseline);

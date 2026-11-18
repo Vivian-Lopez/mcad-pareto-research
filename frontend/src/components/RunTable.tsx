@@ -23,6 +23,7 @@ import {
 } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
 import type { RunStatus } from "../api/client";
+import type { DemoRun } from "../api/demo";
 import {
     fmtWorkload,
     fmtEngine,
@@ -34,15 +35,29 @@ import {
 
 // ── Detail drawer ─────────────────────────────────────────────────────────
 
-function RunDetailDrawer({ run, onClose }: { run: RunStatus; onClose: () => void }) {
+export function RunDetailDrawer({ run, onClose }: { run: RunStatus; onClose: () => void }) {
     const config = run.config as Record<string, unknown>;
+    const recorded = "demo_experiment" in run ? run as DemoRun : null;
     return (
-        <Drawer anchor="right" open onClose={onClose} PaperProps={{ sx: { width: 360, p: 3 } }}>
+        <Drawer anchor="right" open onClose={onClose} PaperProps={{ role: "dialog", "aria-label": "Run detail", sx: { width: { xs: "100%", sm: 430 }, maxWidth: "100vw", p: 3, overflowWrap: "anywhere" } }}>
             <Box display="flex" alignItems="center" justifyContent="space-between" mb={2}>
                 <Typography variant="h6" fontWeight={600}>Run Detail</Typography>
-                <IconButton size="small" onClick={onClose}><CloseIcon /></IconButton>
+                <IconButton size="small" onClick={onClose} aria-label="Close run detail"><CloseIcon /></IconButton>
             </Box>
             <Divider sx={{ mb: 2 }} />
+            {recorded && <>
+                <Chip label="Historical measurement" color="primary" variant="outlined" sx={{ mb: 2 }} />
+                <Typography variant="body2" mb={2}>Source: results/benchmarks.db<br />Experiment: {recorded.experiment_id}<br />Type: {recorded.experiment_type}</Typography>
+                <Typography variant="subtitle2">Recorded environment</Typography>
+                <Typography variant="body2" mb={2}>
+                    {recorded.instance_type ?? "Local CPU"} · {recorded.cpu_count ?? "unknown"} logical CPUs<br />
+                    CPU: {recorded.cpu_model ?? "unavailable"} · Threads: {recorded.num_threads ?? "not recorded"}<br />
+                    Python {recorded.python_version ?? "—"} · NumPy {recorded.numpy_version ?? "—"} · JAX {recorded.jax_version ?? "—"}<br />
+                    Estimated USD/run: {recorded.cost_per_run == null ? (recorded.cost_basis === "unverified_pricing_omitted" ? "unverified source pricing omitted" : "not recorded") : `$${recorded.cost_per_run.toExponential(5)}`}<br />
+                    {recorded.historical_hourly_rate_usd != null && <>Historical USD/hour: ${recorded.historical_hourly_rate_usd}<br /></>}
+                    Independently timed no-AD baseline: {fmtMs(recorded.baseline_mean_ms)} ms
+                </Typography>
+            </>}
 
             <Typography variant="caption" color="text.secondary">ID</Typography>
             <Typography variant="body2" fontFamily="monospace" mb={1.5}>{run.id}</Typography>
@@ -65,7 +80,7 @@ function RunDetailDrawer({ run, onClose }: { run: RunStatus; onClose: () => void
                 {Object.entries(config).filter(([k]) => k !== "workload_type").map(([k, v]) => (
                     <Box key={k} display="flex" justifyContent="space-between">
                         <Typography variant="caption" color="text.secondary">{k}</Typography>
-                        <Typography variant="caption" fontFamily="monospace">{String(v)}</Typography>
+                        <Typography variant="caption" fontFamily="monospace" sx={{ maxWidth: "70%", textAlign: "right" }}>{Array.isArray(v) ? JSON.stringify(v) : String(v)}</Typography>
                     </Box>
                 ))}
             </Box>
@@ -175,6 +190,9 @@ export default function RunTable({ runs, variant = "full" }: Props) {
                             key={run.id}
                             hover
                             onClick={full ? () => setSelectedRun(run) : undefined}
+                            tabIndex={full ? 0 : undefined}
+                            onKeyDown={full ? (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); setSelectedRun(run); } } : undefined}
+                            aria-label={full ? `Inspect run ${run.id.slice(0, 8)}` : undefined}
                             sx={full ? { cursor: "pointer" } : undefined}
                         >
                             {full && (

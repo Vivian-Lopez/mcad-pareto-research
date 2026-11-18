@@ -6,6 +6,7 @@
 
 export const WORKLOAD_LABELS: Record<string, string> = {
     european: "European",
+    european_local_vol: "Local volatility",
     asian: "Asian",
     barrier: "Barrier",
     basket: "Basket",

@@ -16,12 +16,16 @@ import PlayArrowIcon from "@mui/icons-material/PlayArrow";
 import HistoryIcon from "@mui/icons-material/History";
 import CompareArrowsIcon from "@mui/icons-material/CompareArrows";
 import AnalyticsIcon from "@mui/icons-material/Analytics";
+import { IS_DEMO } from "../config";
 
 export const DRAWER_WIDTH = 240;
 
 interface Props {
     currentPage: string;
     onNavigate: (page: string) => void;
+    mobile: boolean;
+    mobileOpen: boolean;
+    onClose: () => void;
 }
 
 const NAV_ITEMS = [
@@ -32,12 +36,14 @@ const NAV_ITEMS = [
     { id: "analysis", label: "Analysis", icon: <AnalyticsIcon /> },
 ];
 
-export default function Sidebar({ currentPage, onNavigate }: Props) {
+export default function Sidebar({ currentPage, onNavigate, mobile, mobileOpen, onClose }: Props) {
     return (
         <Drawer
-            variant="permanent"
+            variant={mobile ? "temporary" : "permanent"}
+            open={!mobile || mobileOpen}
+            onClose={onClose}
             sx={{
-                width: DRAWER_WIDTH,
+                width: mobile ? 0 : DRAWER_WIDTH,
                 flexShrink: 0,
                 "& .MuiDrawer-paper": {
                     width: DRAWER_WIDTH,
@@ -57,12 +63,15 @@ export default function Sidebar({ currentPage, onNavigate }: Props) {
                 </Box>
             </Toolbar>
             <Divider />
-            <List dense>
-                {NAV_ITEMS.map((item) => (
+            <List component="nav" aria-label="Main navigation">
+                {(IS_DEMO ? [NAV_ITEMS[3], NAV_ITEMS[1], NAV_ITEMS[0], NAV_ITEMS[4], NAV_ITEMS[2]] : NAV_ITEMS).map((item) => (
                     <ListItem key={item.id} disablePadding>
                         <ListItemButton
+                            component="a"
+                            href={`#${item.id}`}
+                            aria-current={currentPage === item.id ? "page" : undefined}
                             selected={currentPage === item.id}
-                            onClick={() => onNavigate(item.id)}
+                            onClick={(event) => { if (!event.ctrlKey && !event.metaKey && !event.shiftKey) { event.preventDefault(); onNavigate(item.id); } }}
                             sx={{
                                 borderRadius: 1,
                                 mx: 0.5,
@@ -77,7 +86,7 @@ export default function Sidebar({ currentPage, onNavigate }: Props) {
                         >
                             <ListItemIcon sx={{ minWidth: 36 }}>{item.icon}</ListItemIcon>
                             <ListItemText
-                                primary={item.label}
+                                primary={IS_DEMO && item.id === "simulate" ? "Explore experiments" : IS_DEMO && item.id === "summary" ? "Project overview" : item.label}
                                 primaryTypographyProps={{ fontSize: 14 }}
                             />
                         </ListItemButton>
