@@ -1,0 +1,541 @@
+campaign,target,protocol,metric,model,attempted,valid,unavailable,invalid_predictions,interval_n,coverage,median_relative_interval_width,abs_error_median,abs_error_p90,abs_error_worst,relative_error_median,relative_error_p90,relative_error_worst,fit_ms_median,fit_ms_p90,fit_ms_worst,fit_and_interval_ms_median,fit_and_interval_ms_p90,fit_and_interval_ms_worst
+historical_european_scalability,1000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,1000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,5000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,runtime,Origin,3,3,0,0,0,,,6.881067741302941e-05,0.0005583629109367813,0.0006807509693177191,0.21875187544414074,0.9790457116209803,1.1691191706651902,0.03591692075133324,0.03768326714634895,0.03812485374510288,0.03679213114082813,0.038458267226815224,0.038874801248311996
+historical_european_scalability,10000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,10000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,runtime,Affine,3,3,0,0,0,,,0.0002035031305121131,0.000365316203132367,0.00040576947128743047,0.21201763137996996,0.38499696821501944,0.4282418024237818,0.04454213194549084,0.045141903683543205,0.0452918466180563,0.045250169932842255,0.04584994167089462,0.045999884605407715
+historical_european_scalability,50000,available,runtime,GP,3,3,0,0,3,0.0,0.26271403647960223,0.00047265267172756295,0.0006981633666899361,0.0007545410404305294,0.796329044004881,0.873300089939609,0.8925428514232909,0.05366699770092964,0.05389982834458351,0.05395803600549698,0.05566701292991638,0.05586706101894379,0.05591707304120064
+historical_european_scalability,50000,available,runtime,Origin,3,3,0,0,0,,,0.0006962729426439701,0.002262378996827696,0.0026539055103736277,0.734833941525262,2.358921990368835,2.7649440025797283,0.03345916047692299,0.03512455150485039,0.03554089926183224,0.0342091079801321,0.03584190271794796,0.036250101402401924
+historical_european_scalability,50000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,available,runtime,Power law,3,3,0,0,0,,,0.00019817585881868726,0.0002334131375427012,0.0002422224572237047,0.25235696138123603,0.3308538449261967,0.35047806581243685,0.03095809370279312,0.031124427914619446,0.031166011467576027,0.03166613169014454,0.03176596947014332,0.03179092891514301
+historical_european_scalability,50000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,runtime,Origin,3,3,0,0,0,,,0.0006497336210765694,0.001846780461358025,0.0021460421714283888,0.6857171785308228,1.9258089049115794,2.2358318365067684,0.03433297388255596,0.03493293188512325,0.035082921385765076,0.03504101186990738,0.03567449748516083,0.03583286888897419
+historical_european_scalability,50000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,50000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,available,memory,Origin,3,1,2,0,0,,,1.5096153846153846,1.5096153846153846,1.5096153846153846,2.0128205128205128,2.0128205128205128,2.0128205128205128,0.03241607919335365,0.03241607919335365,0.03241607919335365,0.03291596658527851,0.03291596658527851,0.03291596658527851
+historical_european_scalability,100000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,available,runtime,Affine,3,3,0,0,0,,,0.00016255020530340082,0.0017110080197100192,0.0020981224733116737,0.1265168619423236,0.4545337203166602,0.5365379349102443,0.04383292980492115,0.043899426236748695,0.04391605034470558,0.044582877308130264,0.044616591185331345,0.044625019654631615
+historical_european_scalability,100000,available,runtime,GP,3,3,0,0,3,0.0,0.408787775177163,0.0005348729889530679,0.0025636577612313865,0.003070853954300966,0.49999699834451505,0.7282295092109763,0.7852876369275915,0.05550007335841656,0.05966643802821636,0.06070802919566631,0.05729193799197674,0.06179190240800381,0.06291689351201057
+historical_european_scalability,100000,available,runtime,Origin,3,3,0,0,0,,,0.0008895485088099913,0.0017368039828049048,0.0019486178513036332,0.4983061814391899,0.6535473943276958,0.6923576975498222,0.03195810131728649,0.03345808945596218,0.033833086490631104,0.032542040571570396,0.034141307696700096,0.03454112447798252
+historical_european_scalability,100000,available,runtime,Piecewise,3,3,0,0,0,,,0.00011876007291336662,0.0017532922513979032,0.0021619252960190373,0.09243391431586423,0.46076980437827114,0.5528537768938728,0.04804180935025215,0.048241857439279556,0.04829186946153641,0.04866695962846279,0.04886682145297527,0.048916786909103394
+historical_european_scalability,100000,available,runtime,Power law,3,3,0,0,0,,,0.00027231190517288187,0.0020776947106078787,0.0025290404119666277,0.21194711903133978,0.5597762349963155,0.6467335139875593,0.030792085453867912,0.030824681743979454,0.03083283081650734,0.03145914524793625,0.03149174153804779,0.031499890610575676
+historical_european_scalability,100000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,common,memory,Origin,3,1,2,0,0,,,1.5096153846153846,1.5096153846153846,1.5096153846153846,2.0128205128205128,2.0128205128205128,2.0128205128205128,0.03245798870921135,0.03245798870921135,0.03245798870921135,0.033041927963495255,0.033041927963495255,0.033041927963495255
+historical_european_scalability,100000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,common,runtime,Affine,3,3,0,0,0,,,0.00018388915199827704,0.0017158577407289746,0.002098849887911649,0.14312549413661205,0.45800426000441397,0.5367239514713644,0.04349998198449612,0.04349998198449612,0.04349998198449612,0.04412513226270676,0.04412513226270676,0.04412513226270676
+historical_european_scalability,100000,common,runtime,GP,3,3,0,0,3,0.0,0.460408142558203,0.0005161567721775656,0.0025357865323176313,0.0030406939723526477,0.4825011583948602,0.7185602631108043,0.7775750392897904,0.052459072321653366,0.05285898223519325,0.052958959713578224,0.05437503568828106,0.054808659479022026,0.05491706542670727
+historical_european_scalability,100000,common,runtime,Origin,3,3,0,0,0,,,0.0008015374660323607,0.0017322872556415974,0.0019649747030439065,0.5024890027787408,0.5995830142217043,0.6238565170824453,0.03441702574491501,0.035083480179309845,0.035250093787908554,0.035041943192481995,0.03570839762687683,0.03587501123547554
+historical_european_scalability,100000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_european_scalability,100000,common,runtime,Power law,3,3,0,0,0,,,0.0002692845774430214,0.002052301020658725,0.002498055131462651,0.20959087467140164,0.5529660698310467,0.6388098686209579,0.030499882996082306,0.03053266555070877,0.030540861189365387,0.031125033274292946,0.031158560886979103,0.031166942790150642
+historical_lv_ad_m_scaling,5000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,5000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,10000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,memory,Origin,3,2,1,0,0,,,151.11132812499994,207.09414062499994,221.08984374999994,496.8165665520845,890.6014085485119,989.0476190476187,0.0327499583363533,0.033850036561489105,0.034125056117773056,0.03343750722706318,0.03458750434219837,0.03487500362098217
+historical_lv_ad_m_scaling,25000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,runtime,Origin,3,3,0,0,0,,,0.07529541642855148,0.09410413094233896,0.09880630957078584,0.20144864142104088,0.3961097732312209,0.4447750561837659,0.03466685302555561,0.03516697324812412,0.03529200330376625,0.03545801155269146,0.03599165938794613,0.036125071346759796
+historical_lv_ad_m_scaling,25000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,25000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,available,memory,Affine,3,1,1,1,0,,,80.10456730769234,80.10456730769234,80.10456730769234,6835.589743589746,6835.589743589746,6835.589743589746,0.0435409601777792,0.0435409601777792,0.0435409601777792,0.04424992948770523,0.04424992948770523,0.04424992948770523
+historical_lv_ad_m_scaling,50000,available,memory,GP,3,0,1,2,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,available,memory,Origin,3,2,1,0,0,,,98.65364583333331,155.8223958333333,170.11458333333331,8128.388888888889,13238.833333333332,14516.444444444443,0.03262457903474569,0.03275785129517317,0.03279116936028004,0.03318756353110075,0.033337599597871304,0.03337510861456394
+historical_lv_ad_m_scaling,50000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,available,memory,Power law,3,2,1,0,0,,,1213.007063021367,2183.4113322355493,2426.0123995390945,103509.91762845116,186317.76333422575,207019.7247606694,0.030062044970691204,0.030145212076604366,0.030166003853082657,0.03068696241825819,0.030770129524171352,0.030790921300649643
+historical_lv_ad_m_scaling,50000,available,runtime,Affine,3,3,0,0,0,,,0.06921942981327944,0.3626148739278349,0.4359637349564738,0.10573675943617916,0.25192921036147287,0.2884773230927963,0.04379195161163807,0.044058309867978096,0.0441248994320631,0.04437495954334736,0.04474208690226078,0.044833868741989136
+historical_lv_ad_m_scaling,50000,available,runtime,GP,3,3,0,0,3,0.0,0.4796178076744324,0.2582940409853468,0.4031153656735251,0.4393206968455696,0.3945593737067549,0.5257739525409801,0.5585775972495364,0.05370914004743099,0.055141886696219444,0.05550007335841656,0.05587493069469929,0.05720858462154865,0.057541998103260994
+historical_lv_ad_m_scaling,50000,available,runtime,Origin,3,3,0,0,0,,,0.11799883157168323,0.4180540055905325,0.4930677990952448,0.18025017110516084,0.29706051262782696,0.3262630980084935,0.03262516111135483,0.03282502293586731,0.03287498839199543,0.033333199098706245,0.03363308496773243,0.033708056434988976
+historical_lv_ad_m_scaling,50000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,available,runtime,Power law,3,3,0,0,0,,,0.04700314798905836,0.3588668195224045,0.436832737405741,0.07180007932843051,0.2456018896673003,0.2890523422520177,0.030416063964366913,0.030483119189739227,0.030499882996082306,0.031082890927791595,0.031150132417678833,0.031166942790150642
+historical_lv_ad_m_scaling,50000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,50000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,available,memory,Affine,3,0,1,2,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,available,memory,GP,3,1,1,1,1,1.0,4375.955199359323,15.51702698501289,15.51702698501289,15.51702698501289,1986.17945408165,1986.17945408165,1986.17945408165,0.053041847422719,0.053041847422719,0.053041847422719,0.054999953135848045,0.054999953135848045,0.054999953135848045
+historical_lv_ad_m_scaling,100000,available,memory,Origin,3,2,1,0,0,,,45.46995192307694,71.78677884615388,78.36598557692311,1032.704545454546,1494.1101398601406,1609.4615384615392,0.03399944398552179,0.03406621981412172,0.034082913771271706,0.03464554902166128,0.03469556104391813,0.034708064049482346
+historical_lv_ad_m_scaling,100000,available,memory,Piecewise,3,0,1,2,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,available,memory,Power law,3,2,1,0,0,,,0.07574275624306546,0.13122932658220474,0.14510096916698956,0.8307226827290182,0.841523593032155,0.8442238206079392,0.029895571060478687,0.03001189325004816,0.03004097379744053,0.030604074709117413,0.030720955692231655,0.030750175938010216
+historical_lv_ad_m_scaling,100000,available,runtime,Affine,3,3,0,0,0,,,0.031236929771011335,0.10912235150830037,0.12859370694262262,0.023809469351306022,0.037720944528249034,0.04119881332248479,0.04391605034470558,0.04611676558852196,0.04666694439947605,0.04454096779227257,0.04667537286877632,0.04720897413790226
+historical_lv_ad_m_scaling,100000,available,runtime,GP,3,3,0,0,3,0.0,0.4199102093905851,0.657957762951519,1.5854565459470529,1.8173312416959364,0.5015097612437622,0.5660907834559128,0.5822360390089505,0.05483301356434822,0.054900068789720535,0.054916832596063614,0.05674990825355053,0.05684993229806423,0.05687493830919266
+historical_lv_ad_m_scaling,100000,available,runtime,Origin,3,3,0,0,0,,,0.051785389758582046,0.11338897829479154,0.1287898754288439,0.041261661723357095,0.06432327300942531,0.07008867583094236,0.03429199568927288,0.034324778243899345,0.03433297388255596,0.03491691313683987,0.03524976782500744,0.03533298149704933
+historical_lv_ad_m_scaling,100000,available,runtime,Piecewise,3,3,0,0,0,,,0.10353240562740762,0.45393214508439944,0.5415320799486474,0.07891465828182562,0.15457964014472667,0.17349588561045193,0.04833308048546314,0.048399390652775764,0.04841596819460392,0.04887511022388935,0.04894142039120197,0.04895799793303013
+historical_lv_ad_m_scaling,100000,available,runtime,Power law,3,3,0,0,0,,,0.10390808100156734,0.1377838560771953,0.1462527998461023,0.060531205004823126,0.07546704599930407,0.0792010062479243,0.0302919652312994,0.030591292306780815,0.03066612407565117,0.030916882678866386,0.03124992363154888,0.031333183869719505
+historical_lv_ad_m_scaling,100000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,memory,Origin,3,2,1,0,0,,,32.05634014423076,47.71126802884615,51.62499999999999,949.3933566433558,1468.6171328671314,1598.4230769230753,0.030291499570012093,0.03052470274269581,0.030583003535866737,0.030875555239617825,0.031108851544559002,0.031167175620794296
+historical_lv_ad_m_scaling,100000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,runtime,Origin,3,3,0,0,0,,,0.04693744741739447,0.04906347522418404,0.04959498217588143,0.01503780534801762,0.06461078452587422,0.07700402932033837,0.0338749960064888,0.03410857170820236,0.03416696563363075,0.03458396531641483,0.03475029952824116,0.03479188308119774
+historical_lv_ad_m_scaling,100000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,100000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,available,memory,Affine,3,0,1,2,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,available,memory,GP,3,2,1,0,2,0.5,1490.255499318392,38.9731472547638,50.67874617763425,53.605145908351865,798.7475606603663,1406.0163205122708,1557.8335104752468,0.054437434300780296,0.054487353190779686,0.05449983291327953,0.05633337423205376,0.05636652931571007,0.056374818086624146
+historical_lv_ad_m_scaling,250000,available,memory,Origin,3,2,1,0,0,,,27.42353331367925,43.19089770047171,47.13273879716982,264.29487948522194,447.83256080270473,493.71698113207543,0.03395858220756054,0.03412547521293163,0.034167198464274406,0.0346045708283782,0.034754606895148754,0.03479211591184139
+historical_lv_ad_m_scaling,250000,available,memory,Piecewise,3,0,1,2,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,available,memory,Power law,3,2,1,0,0,,,0.6397404354654936,1.1392157436909964,1.264084570747372,0.9603198285799177,0.9803545351170836,0.9853632117513751,0.029812566936016083,0.029962696135044098,0.0300002284348011,0.030479044653475285,0.030629453249275684,0.030667055398225784
+historical_lv_ad_m_scaling,250000,available,runtime,Affine,3,3,0,0,0,,,0.4213000515101575,1.1379987659951423,1.3171734446163885,0.11615530419436691,0.19176481733428768,0.2106671956192679,0.04337495192885399,0.045708660036325455,0.04629208706319332,0.04404108040034771,0.04634181968867779,0.04691700451076031
+historical_lv_ad_m_scaling,250000,available,runtime,GP,3,3,0,0,3,0.0,0.4785929530591656,2.5783816154028334,3.483017628684052,3.7091766320043567,0.6818296000335431,0.7050678696841272,0.7108774370967732,0.05587493069469929,0.05684220232069492,0.05708402022719383,0.05791615694761276,0.05878321826457977,0.058999983593821526
+historical_lv_ad_m_scaling,250000,available,runtime,Origin,3,3,0,0,0,,,0.31540068745254146,1.3669409250657703,1.6298259844690772,0.08695812559918266,0.2259296097862431,0.2606724808330082,0.03183400258421898,0.032366905361413956,0.0325001310557127,0.032458920031785965,0.03302460536360741,0.03316602669656277
+historical_lv_ad_m_scaling,250000,available,runtime,Piecewise,3,3,0,0,0,,,0.4381229816438741,1.0194545310884484,1.1647874184495919,0.12079350103321854,0.17319450103625855,0.18629475103701854,0.04783296026289463,0.051899487152695656,0.05291611887514591,0.04841596819460392,0.05248324014246464,0.05350005812942982
+historical_lv_ad_m_scaling,250000,available,runtime,Power law,3,3,0,0,0,,,0.5522563491428478,0.7565859573221715,0.8076683593670024,0.10269510378244559,0.19868277105351953,0.222679687871288,0.03045797348022461,0.030758045613765717,0.030833063647150993,0.031082890927791595,0.031349435448646545,0.03141607157886028
+historical_lv_ad_m_scaling,250000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,memory,Origin,3,2,1,0,0,,,79.68186598557689,118.44887319711536,128.14062499999997,1046.5440473543786,1807.9318863939511,1998.2788461538441,0.030687428079545498,0.030937488190829754,0.031000003218650818,0.03129150718450546,0.03152471035718918,0.03158301115036011
+historical_lv_ad_m_scaling,250000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,runtime,Origin,3,3,0,0,0,,,0.3072762281587518,1.208261199482601,1.4335074423135632,0.11293830553167074,0.2060064775155883,0.22927352051156766,0.034207943826913834,0.03590798005461693,0.0363329891115427,0.03483286127448082,0.036532897502183914,0.03695790655910969
+historical_lv_ad_m_scaling,250000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_ad_m_scaling,250000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,10000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,25000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,runtime,Origin,3,3,0,0,0,,,0.016577957088835304,0.058645235744920525,0.06916205540894182,0.0489649636490367,0.17284480484477371,0.20381476514370797,0.03537512384355068,0.035408465191721916,0.035416800528764725,0.03616698086261749,0.03620069473981857,0.03620912320911884
+historical_lv_engine_scalability,50000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,available,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,runtime,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,50000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,runtime,Affine,3,3,0,0,0,,,0.017419958896180532,0.036002663443456394,0.04064833958027536,0.027653531145312018,0.0568736592863373,0.06417869132159362,0.04437495954334736,0.04487507976591587,0.045000109821558,0.045165885239839554,0.045666005462408066,0.045791035518050194
+historical_lv_engine_scalability,100000,available,runtime,GP,3,3,0,0,3,0.0,0.4277130876033115,0.26588681682309667,0.39238988793756596,0.42401565571618327,0.4220853455490941,0.4252052782094495,0.42598526137453835,0.05366699770092964,0.055733416229486465,0.05625002086162567,0.05566701292991638,0.05776695907115936,0.05829194560647011
+historical_lv_engine_scalability,100000,available,runtime,Origin,3,3,0,0,0,,,0.036319898589262434,0.07113244640902965,0.07983558336397145,0.05734461934880507,0.11285771837690776,0.12673599313393344,0.03304099664092064,0.03310823813080788,0.033125048503279686,0.033708056434988976,0.033875321969389915,0.03391713835299015
+historical_lv_engine_scalability,100000,available,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,available,runtime,Power law,3,3,0,0,0,,,0.013835242227765554,0.02855271930987129,0.03223208858039772,0.02171211254903258,0.04527620752037464,0.05116723126321015,0.0310409814119339,0.032374635338783264,0.032708048820495605,0.031708041206002235,0.03300798125565052,0.03333296626806259
+historical_lv_engine_scalability,100000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,runtime,Origin,3,3,0,0,0,,,0.0445871705716433,0.05575872722167909,0.05855161638418804,0.07039761738285875,0.08843831878433885,0.09294849413470886,0.03529200330376625,0.035492051392793655,0.03554206341505051,0.03591715358197689,0.03614979796111584,0.036207959055900574
+historical_lv_engine_scalability,100000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,100000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,available,runtime,Affine,3,3,0,0,0,,,0.037476894883459844,0.041407767399911366,0.04239048552902425,0.023120178406747568,0.026386119372483,0.027202604613916857,0.04358310252428055,0.043783895671367645,0.04383409395813942,0.04437495954334736,0.04447498358786106,0.04449998959898949
+historical_lv_engine_scalability,250000,available,runtime,GP,3,3,0,0,3,0.0,0.45706750818879016,1.112330084028531,1.5156848218498062,1.6165235063051249,0.6628092908851325,0.6815351937728159,0.6862166694947367,0.05516689270734787,0.05553346127271652,0.055625103414058685,0.05704187788069248,0.05737566389143467,0.057459110394120216
+historical_lv_engine_scalability,250000,available,runtime,Origin,3,3,0,0,0,,,0.047248860540434645,0.061599285150725526,0.06518689130329824,0.019298426412167235,0.03732480290029838,0.04183139702233117,0.031708041206002235,0.03187437541782856,0.03191595897078514,0.03229198046028614,0.03249128349125385,0.03254110924899578
+historical_lv_engine_scalability,250000,available,runtime,Piecewise,3,3,0,0,0,,,0.07447876009926846,0.07613882062280242,0.0765538357536859,0.047227454298173946,0.04768079272666301,0.047794127333785276,0.04812492989003658,0.04855780862271786,0.048666028305888176,0.04870793782174587,0.049174344167113304,0.04929094575345516
+historical_lv_engine_scalability,250000,available,runtime,Power law,3,3,0,0,0,,,0.07160108271102494,0.20853999463116646,0.2427747226112018,0.044172010822748214,0.13346812045351075,0.15579214786120138,0.03070896491408348,0.03094179555773735,0.031000003218650818,0.031458912417292595,0.03162450157105923,0.031665898859500885
+historical_lv_engine_scalability,250000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,runtime,Origin,3,3,0,0,0,,,0.07391228900044289,0.14509837845438348,0.16289490081786862,0.045597836038852854,0.09274523037763857,0.10453207896233499,0.03462517634034157,0.03465777263045311,0.034665921702980995,0.035250093787908554,0.035316403955221176,0.03533298149704933
+historical_lv_engine_scalability,250000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,250000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,available,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,available,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,available,memory,Origin,3,1,2,0,0,,,0.011718749999999972,0.011718749999999972,0.011718749999999972,0.10344827586206871,0.10344827586206871,0.10344827586206871,0.03374996595084667,0.03374996595084667,0.03374996595084667,0.03437488339841366,0.03437488339841366,0.03437488339841366
+historical_lv_engine_scalability,500000,available,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,available,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,available,runtime,Affine,3,3,0,0,0,,,0.12962217819425437,0.16159503939627928,0.1695882546967855,0.02580889507862903,0.04946033759965063,0.05537319822990602,0.043708132579922676,0.043874466791749,0.04391605034470558,0.04433305002748966,0.04449938423931599,0.04454096779227257
+historical_lv_engine_scalability,500000,available,runtime,GP,3,3,0,0,3,0.0,0.4382922418094522,1.496529908064772,2.3464162148042824,2.55888779148916,0.48217007942053275,0.5040313418883435,0.5094966575052962,0.05587516352534294,0.05604131147265434,0.05608284845948219,0.05775014869868755,0.05801632069051266,0.05808286368846893
+historical_lv_engine_scalability,500000,available,runtime,Origin,3,3,0,0,0,,,0.10922608301271985,0.1609617056199948,0.17389561127181352,0.021747856389979,0.04977326490102984,0.05677961702879255,0.03179092891514301,0.03372472710907459,0.03420817665755749,0.03241607919335365,0.03438321873545647,0.03487500362098217
+historical_lv_engine_scalability,500000,available,runtime,Piecewise,3,3,0,0,0,,,0.14319024943393277,0.1640443317281326,0.16925785230168255,0.02851041523453508,0.04991433642130004,0.05526531671799128,0.04812516272068024,0.05005784332752228,0.05054101347923279,0.048708170652389526,0.050708092749118805,0.051208073273301125
+historical_lv_engine_scalability,500000,available,runtime,Power law,3,3,0,0,0,,,0.13282416511574713,0.37638339464564813,0.43727320202812336,0.026446438326637896,0.11799805661897575,0.1408859611920602,0.03041699528694153,0.03048330545425415,0.030499882996082306,0.03108382225036621,0.031149573624134064,0.031166011467576027
+historical_lv_engine_scalability,500000,common,memory,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,memory,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,memory,Origin,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,memory,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,memory,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,runtime,Affine,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,runtime,GP,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,runtime,Origin,3,3,0,0,0,,,0.32710398914376393,0.33638094199459667,0.33870018020730486,0.10680453115715678,0.10866211787322988,0.10912651455224816,0.034082913771271706,0.03475029952824116,0.03491714596748352,0.034708064049482346,0.03544175997376442,0.03562518395483494
+historical_lv_engine_scalability,500000,common,runtime,Piecewise,3,0,3,0,0,,,,,,,,,,,,,,
+historical_lv_engine_scalability,500000,common,runtime,Power law,3,0,3,0,0,,,,,,,,,,,,,,
+local_repeated_v1,10000,available,memory,Affine,8,8,0,0,8,0.25,0.04223585941147773,9.263822115384613,23.03834134615388,24.030849358974336,0.03920221616994082,0.08883794642898615,0.09723347966203895,0.04641595296561718,0.04852497950196266,0.05062483251094818,5.927707999944687,6.079878727905452,6.21279189363122
+local_repeated_v1,10000,available,memory,GP,8,8,0,0,8,0.25,0.02960201664513453,6.077785780646934,16.346054345790673,19.85324275449142,0.022920314390121238,0.056381018022499396,0.05819754204498385,0.05779194179922342,0.06548759993165731,0.06866687908768654,0.06014597602188587,0.0680836383253336,0.0715828500688076
+local_repeated_v1,10000,available,memory,Origin,8,8,0,0,8,0.0,0.032689320183006604,441.767361111111,467.9678819444443,469.3958333333333,1.6883953588453202,1.748972897245516,1.769392362815353,0.036291428841650486,0.03878313582390547,0.040999846532940865,4.944979096762836,5.072570592164993,5.279624834656715
+local_repeated_v1,10000,available,memory,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,10000,available,memory,Power law,8,8,0,0,8,0.375,0.02636909916969496,7.321780049998722,16.253332091725845,16.497074237219664,0.027941611166285227,0.0626364428494548,0.06675036359997841,0.0331454211845994,0.03450801596045494,0.035499921068549156,4.853000049479306,5.013783066533506,5.1183749455958605
+local_repeated_v1,10000,available,runtime,Affine,8,8,0,0,8,0.25,0.055666471746727626,0.00014021944744178175,0.0010801629655254174,0.002578181914316524,0.036621716332364135,0.0698305683665119,0.10303898012357994,0.0466459896415472,0.055175088346004486,0.06375019438564777,5.968541488982737,6.304187653586268,6.447833962738514
+local_repeated_v1,10000,available,runtime,GP,8,8,0,0,8,0.125,0.2944202259928454,0.001888861024380992,0.012625699631662013,0.022448639773644842,0.2545840127843941,0.43335916460546314,0.4841040365725633,0.0584794906899333,0.07394107524305582,0.07720803841948509,0.0608544796705246,0.07644561119377613,0.07962505333125591
+local_repeated_v1,10000,available,runtime,Origin,8,8,0,0,8,0.25,0.03241451191828404,0.0007567816310458714,0.0014888222484538917,0.001526628657140665,0.5198945149665841,1.369768399342933,1.3950521135045837,0.03629154525697231,0.037437514401972294,0.03875000402331352,4.9967085942626,11.708921100944277,26.7594160977751
+local_repeated_v1,10000,available,runtime,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,10000,available,runtime,Power law,8,8,0,0,8,0.25,0.04940883431663419,0.00023247853430473408,0.0020028816773501523,0.00301543693874564,0.06555777184746925,0.16491287879669692,0.174830991901911,0.03308337181806564,0.037108827382326126,0.03862520679831505,4.870854434557259,4.975387384183705,5.207875045016408
+local_repeated_v1,10000,common,memory,Affine,8,8,0,0,8,0.25,0.04223585941147773,9.263822115384613,23.03834134615388,24.030849358974336,0.03920221616994082,0.08883794642898615,0.09723347966203895,0.047166598960757256,0.048925052396953106,0.049625057727098465,5.946457968093455,6.111616129055619,6.2719162087887526
+local_repeated_v1,10000,common,memory,GP,8,8,0,0,8,0.25,0.02960201664513453,6.077785780646934,16.346054345790673,19.85324275449142,0.022920314390121238,0.056381018022499396,0.05819754204498385,0.057999975979328156,0.062345643527805805,0.06587500683963299,0.06039545405656099,0.0649377005174756,0.06829202175140381
+local_repeated_v1,10000,common,memory,Origin,8,8,0,0,8,0.0,0.032689320183006604,441.767361111111,467.9678819444443,469.3958333333333,1.6883953588453202,1.748972897245516,1.769392362815353,0.03502087201923132,0.035328930243849754,0.03570900298655033,4.9382083816453815,5.066216131672263,5.280999932438135
+local_repeated_v1,10000,common,memory,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,10000,common,memory,Power law,8,8,0,0,8,0.375,0.02636909916969496,7.321780049998722,16.253332091725845,16.497074237219664,0.027941611166285227,0.0626364428494548,0.06675036359997841,0.03283354453742504,0.03344167489558458,0.03379094414412975,4.861062509007752,4.888741159811616,4.927708068862557
+local_repeated_v1,10000,common,runtime,Affine,8,8,0,0,8,0.25,0.055666471746727626,0.00014021944744178175,0.0010801629655254174,0.002578181914316524,0.036621716332364135,0.0698305683665119,0.10303898012357994,0.04587543662637472,0.04760432057082653,0.05037500523030758,5.939625087194145,6.078275293111801,6.253333995118737
+local_repeated_v1,10000,common,runtime,GP,8,8,0,0,8,0.125,0.2944202259928454,0.001888861024380992,0.012625699631662013,0.022448639773644842,0.2545840127843941,0.43335916460546314,0.4841040365725633,0.05820801015943289,0.0627921661362052,0.06308406591415405,0.06068754009902477,0.06517514120787382,0.0652919989079237
+local_repeated_v1,10000,common,runtime,Origin,8,8,0,0,8,0.25,0.03241451191828404,0.0007567816310458714,0.0014888222484538917,0.001526628657140665,0.5198945149665841,1.369768399342933,1.3950521135045837,0.03502110484987497,0.03895438276231289,0.04487484693527222,4.928208538331091,5.043283081613481,5.167125025764108
+local_repeated_v1,10000,common,runtime,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,10000,common,runtime,Power law,8,8,0,0,8,0.25,0.04940883431663419,0.00023247853430473408,0.0020028816773501523,0.00301543693874564,0.06555777184746925,0.16491287879669692,0.174830991901911,0.032791984267532825,0.03353764768689871,0.0339169055223465,4.858916508965194,4.933912632986903,5.0640839617699385
+local_repeated_v1,20000,available,memory,Affine,8,8,0,0,8,0.75,0.07300297791573579,5.166002338435419,25.713706420068117,42.083758503401384,0.02279666678186871,0.0873409362676557,0.13806205267241464,0.04616705700755119,0.05208344664424658,0.055584125220775604,6.567541975528002,6.7906750831753016,6.835708161816001
+local_repeated_v1,20000,available,memory,GP,8,8,0,0,8,0.125,0.03427663169439745,17.48486927985546,69.08868893416337,97.46742510284236,0.06727810009546259,0.1990014209224175,0.2275753136863924,0.06089603994041681,0.07336637936532497,0.07616705261170864,0.06337452214211226,0.07556614000350237,0.07824995554983616
+local_repeated_v1,20000,available,memory,Origin,8,8,0,0,8,0.0,0.052946782930002795,446.0008012820516,472.4866185897441,479.01883012820537,1.6550865023358894,1.7814801993764118,1.837117539592422,0.03487500362098217,0.04071246366947889,0.042082974687218666,5.595166468992829,5.86939116474241,5.948083009570837
+local_repeated_v1,20000,available,memory,Piecewise,8,8,0,0,8,0.75,0.11962298457597567,22.21926678015558,42.15879032911815,63.35770813067464,0.06589854450900623,0.15132243528079023,0.2078544205226746,0.05197897553443909,0.05392506718635559,0.054042087867856026,7.1268335450440645,7.282587606459856,7.4321250431239605
+local_repeated_v1,20000,available,memory,Power law,8,8,0,0,8,0.25,0.03385145257406097,7.023035777670003,44.91416197871141,67.86118171402279,0.03236059300682356,0.1280934267484524,0.15844811432540498,0.03300001844763756,0.03566262312233448,0.03574998117983341,5.496229510754347,5.616824980825186,5.72754186578095
+local_repeated_v1,20000,available,runtime,Affine,8,8,0,0,8,0.5,0.056134093790541614,7.535678209407619e-05,0.0021760285017555754,0.004920924360844868,0.03985257616303517,0.0827557281020431,0.1041123325704597,0.04618742968887091,0.04705425817519426,0.04708277992904186,6.566999945789576,6.681824894621968,6.766874808818102
+local_repeated_v1,20000,available,runtime,GP,8,8,0,0,8,0.125,0.34016387606348675,0.003786629741524366,0.028581645465719757,0.03843061293678125,0.3450858142845673,0.46755355432681317,0.5154001337565604,0.06183341611176729,0.08172073867172003,0.08233403787016869,0.06431248039007187,0.0850125215947628,0.08591706864535809
+local_repeated_v1,20000,available,runtime,Origin,8,8,0,0,8,0.125,0.038225293041179526,0.001146142804422063,0.00248003368839051,0.003625045994965305,0.45749625917493103,1.2069066546890634,1.349339510189281,0.03622903022915125,0.041853683069348335,0.044625019654631615,5.5929794907569885,5.636270483955741,5.7023330591619015
+local_repeated_v1,20000,available,runtime,Piecewise,8,8,0,0,8,0.375,0.08235698889933482,0.00016918986254062034,0.003544709450866074,0.0052104414245911015,0.05311216473165527,0.11188617466120605,0.11573269755738129,0.05377107299864292,0.056499894708395004,0.05766586400568485,7.137624896131456,7.4082751059904695,7.5156670063734055
+local_repeated_v1,20000,available,runtime,Power law,8,8,0,0,8,0.25,0.05515268929410292,0.00023471323856856757,0.004568098021723764,0.008397110533527555,0.14458246776108402,0.1782561728022618,0.17965134773975433,0.0328955939039588,0.03444978501647711,0.03695790655910969,5.490103969350457,5.769321252591908,5.885374965146184
+local_repeated_v1,20000,common,memory,Affine,8,8,0,0,8,0.625,0.10870348801378674,7.890625,33.46770833333332,40.999999999999886,0.028919905132584522,0.10215449026079898,0.15908815326785453,0.04624994471669197,0.04919201601296663,0.049541937187314034,5.936103989370167,6.087916158139706,6.098999874666333
+local_repeated_v1,20000,common,memory,GP,8,8,0,0,8,0.25,0.03922506969928631,10.382779691595573,62.42991424122184,134.76649701214376,0.04792061491525623,0.16657348702115843,0.31466438966243393,0.05904200952500105,0.0647286418825388,0.06487499922513962,0.061541562899947166,0.06719119846820831,0.06724987179040909
+local_repeated_v1,20000,common,memory,Origin,8,8,0,0,8,0.0,0.06291788601748524,1138.620659722222,1175.1482638888886,1188.6961805555552,4.126162448924478,4.35809882123826,4.4846227087203445,0.03514543641358614,0.03682069946080446,0.0402920413762331,4.93202090729028,5.195324798114598,5.239832913503051
+local_repeated_v1,20000,common,memory,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,20000,common,memory,Power law,8,8,0,0,8,0.25,0.034315575442559906,11.5529080787324,36.99173097949732,77.46276808992428,0.04274243435634717,0.10556812482567525,0.1808667226868877,0.03299955278635025,0.03457125276327133,0.035125063732266426,4.863625043071806,4.954704339616001,5.067958030849695
+local_repeated_v1,20000,common,runtime,Affine,8,8,0,0,8,0.5,0.10892571145169178,0.00046065861048797524,0.004073483333922904,0.004130411287769628,0.04819004580620038,0.10349656727421179,0.11692710683856766,0.04581257235258818,0.047579314559698105,0.048832967877388,5.928957951255143,6.080349860712886,6.21183286421001
+local_repeated_v1,20000,common,runtime,GP,8,8,0,0,8,0.0,0.25725438709340137,0.007387233975325708,0.05185945559448181,0.0776910177965507,0.6553498241241555,0.8598162820859017,0.8629711310387432,0.05985354073345661,0.06516606081277132,0.06691599264740944,0.06239558570086956,0.06733308546245098,0.06937491707503796
+local_repeated_v1,20000,common,runtime,Origin,8,8,0,0,8,0.125,0.05106004612106431,0.0017319268340037892,0.003298877598717807,0.004043793517889247,1.0347652139636243,2.9051980708771956,3.2188901990697123,0.03591645509004593,0.0369000481441617,0.03812485374510288,4.9343539867550135,5.053549725562334,5.146415904164314
+local_repeated_v1,20000,common,runtime,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,20000,common,runtime,Power law,8,8,0,0,8,0.125,0.0629292882030656,0.0006038836176437481,0.009041068073361818,0.010820412064310225,0.17233558664177528,0.30500417651843653,0.3065021139039826,0.03299990203231573,0.03418389242142439,0.03529200330376625,4.87891654483974,4.993833997286856,5.041958997026086
+local_repeated_v1,50000,available,memory,Affine,8,8,0,0,8,0.5,0.13168954694148183,23.560750932835873,100.58611197484782,254.93902017689317,0.08509884992536237,0.2895406044957353,0.6297058080837169,0.0457915011793375,0.04757947754114866,0.05087512545287609,7.206229493021965,7.258128677494824,7.287207990884781
+local_repeated_v1,50000,available,memory,GP,8,8,0,0,8,0.75,0.08458692671756218,3.784783355467823,12.972813766371784,20.133540785299942,0.018290318433775272,0.04599645230960811,0.07141795833461284,0.060895574279129505,0.06642874795943499,0.07375003769993782,0.06335449870675802,0.06872073281556368,0.07604202255606651
+local_repeated_v1,50000,available,memory,Origin,8,8,0,0,8,0.0,0.11679405694978773,673.9566627358494,780.8437205188679,953.8776533018868,2.4979624370796323,2.5929955546537156,2.605227568430602,0.034937518648803234,0.035746232606470585,0.03700004890561104,6.194646004587412,6.3232916640117764,6.448708008974791
+local_repeated_v1,50000,available,memory,Piecewise,8,8,0,0,8,0.375,0.10434237681685593,33.98460648148141,101.53695891203716,251.88587962962964,0.11662362632368303,0.30769344099265905,0.6221644739475234,0.05212507676333189,0.05359570495784283,0.05625002086162567,7.770146010443568,7.8350543742999434,7.8788329847157
+local_repeated_v1,50000,available,memory,Power law,8,8,0,0,8,0.5,0.06987926363014382,4.51379279044572,34.662975057408275,46.240723189368,0.021297184794946265,0.09791497768715733,0.11421575223020963,0.03322900738567114,0.03485369961708784,0.03791693598031998,6.113999872468412,6.149453669786453,6.15595793351531
+local_repeated_v1,50000,available,runtime,Affine,8,8,0,0,8,0.5,0.09243396441848378,0.0004460523964764199,0.00848960902753465,0.01108302293881265,0.02656507770487303,0.11085156242253662,0.12412829355924024,0.04670803900808096,0.050162593834102154,0.050833914428949356,7.200687425211072,7.439228636212647,7.541166851297021
+local_repeated_v1,50000,available,runtime,GP,8,8,0,0,8,0.0,0.42336017241056956,0.015267816936194483,0.09050935628636127,0.14854841464459784,0.5757188488817389,0.6887183407000057,0.6981360577728026,0.06329198367893696,0.07111253216862679,0.08654198609292507,0.06556289736181498,0.07375006098300219,0.08979183621704578
+local_repeated_v1,50000,available,runtime,Origin,8,8,0,0,8,0.125,0.07797202902773426,0.0012422340651154053,0.009686955704746194,0.010550450286447272,0.4094172368780928,1.115042679937762,1.3732342337479404,0.0370625639334321,0.03942935727536678,0.03945804201066494,6.225583492778242,6.507112714461982,6.527791963890195
+local_repeated_v1,50000,available,runtime,Piecewise,8,8,0,0,8,0.625,0.11230974055328569,0.0004263508200421163,0.00993984808273505,0.014194652988161485,0.028214721320703573,0.1388825849766486,0.1486738867693618,0.05249993409961462,0.05421256646513939,0.05529215559363365,7.761874468997121,7.888612546958029,8.009625133126974
+local_repeated_v1,50000,available,runtime,Power law,8,8,0,0,8,0.25,0.07417688624864359,0.0017583063570117637,0.005364335562414944,0.009313364592246638,0.23575764389804404,0.3569344450422824,0.39692854413763684,0.03304204437881708,0.03370458725839853,0.03379210829734802,6.137707852758467,6.191829405725002,6.259875139221549
+local_repeated_v1,50000,common,memory,Affine,8,8,0,0,8,0.375,0.30147593491438324,39.31550480769215,186.51702724358955,340.4567307692308,0.12960526820337953,0.5758214038592371,0.8409367095622434,0.04575005732476711,0.0472421757876873,0.049459049478173256,5.952520994469523,7.072508218698204,7.449459051713347
+local_repeated_v1,50000,common,memory,GP,8,8,0,0,8,0.375,0.03778505385992838,11.512152777777786,70.9059027777778,112.02604166666669,0.04242103044160024,0.19719907458376468,0.2767071476354655,0.05908345337957144,0.0931338407099247,0.1116250641644001,0.061541562899947166,0.09662143420428038,0.11712498962879181
+local_repeated_v1,50000,common,memory,Origin,8,8,0,0,8,0.0,0.15847033294049923,3260.2586805555547,3434.0203124999994,3637.6024305555547,11.749872735403748,12.134070770461085,12.337993209894154,0.03497907891869545,0.03651666920632124,0.039665959775447845,4.924312466755509,5.065570631995797,5.322500132024288
+local_repeated_v1,50000,common,memory,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,50000,common,memory,Power law,8,8,0,0,8,0.25,0.0419822672537912,14.61794462111969,29.650160750445494,36.455819989212216,0.053018976983054605,0.07970511018604766,0.11160834629560305,0.03287452273070812,0.03991222474724054,0.043791020289063454,4.860541434027255,5.343862413428724,6.108582951128483
+local_repeated_v1,50000,common,runtime,Affine,8,8,0,0,8,0.625,0.13891553318329075,0.0009552675054575906,0.0033157570435641296,0.004054620936035258,0.052846823973014434,0.14592222643555824,0.19833639921665303,0.046396045945584774,0.04890821874141693,0.04937499761581421,5.92091609723866,6.065871496684849,6.321167107671499
+local_repeated_v1,50000,common,runtime,GP,8,8,0,0,8,0.0,0.12198756119226188,0.020775164374046858,0.13103792001338052,0.20558225004416375,0.8197954558610131,0.9424204413364414,0.9425230559326829,0.06045831833034754,0.06677932105958462,0.07287482731044292,0.06324995774775743,0.06929181981831789,0.07570791058242321
+local_repeated_v1,50000,common,runtime,Origin,8,8,0,0,8,0.0,0.06853913635401357,0.007066122406265797,0.011115841068741321,0.011488787871268055,1.661140515938062,5.417423647677519,6.5226444873111085,0.03543740604072809,0.03618316259235144,0.03641704097390175,4.943145904690027,5.076445336453617,5.205916007980704
+local_repeated_v1,50000,common,runtime,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,50000,common,runtime,Power law,8,8,0,0,8,0.0,0.07060477977016438,0.0036855514145519,0.025569559954496383,0.02655270829354145,0.4038246542536037,0.5158655437762735,0.5509115314192757,0.03312458284199238,0.03446235787123442,0.036708079278469086,4.857895546592772,4.97920427005738,5.187541013583541
+local_repeated_v1,100000,available,memory,Affine,8,8,0,0,8,0.625,0.0547700404388998,12.553263143605449,31.242778802542702,49.73437699629528,0.042880091056894394,0.08750356841590645,0.10283251405542056,0.04606239963322878,0.052366917952895164,0.06449990905821323,7.862103870138526,7.977325073443353,8.074916899204254
+local_repeated_v1,100000,available,memory,GP,8,8,0,0,8,0.25,0.058935586887789354,31.56160322930519,153.58728958354465,374.72055254926977,0.0930769778053499,0.346934950812261,0.6097923133403381,0.06377056706696749,0.07479551713913679,0.08462509140372276,0.0662290258333087,0.07701662834733725,0.08716597221791744
+local_repeated_v1,100000,available,memory,Origin,8,8,0,0,8,0.0,0.05946930135470922,496.4962097772274,529.7819203795376,531.8329723597358,1.6202412239819841,1.856170763811773,1.8642450655700722,0.03535405267030001,0.03869181964546442,0.04370789974927902,6.861270638182759,7.096216711215675,7.600041106343269
+local_repeated_v1,100000,available,memory,Piecewise,8,8,0,0,8,0.5,0.07071298426546568,14.077234050671564,62.477151175213706,135.4250569800571,0.046723922185034794,0.1624719995810673,0.2203806495755474,0.052061863243579865,0.05646257195621729,0.057541998103260994,8.40870791580528,8.566675172187388,8.857583859935403
+local_repeated_v1,100000,available,memory,Power law,8,8,0,0,8,0.25,0.04485380474509611,25.633577047222232,78.12863600011164,153.500264337256,0.08883320455010402,0.16891152708427282,0.2497948955609031,0.033354503102600574,0.03647531848400831,0.038458965718746185,6.766979116946459,6.908033974468708,7.203084183856845
+local_repeated_v1,100000,available,runtime,Affine,8,8,0,0,8,0.5,0.05998599719699538,0.00035645047464351776,0.006043134167292575,0.013672737813997415,0.045330365803488634,0.0980890293708428,0.1435788380280355,0.04662515129894018,0.0552874756976962,0.07200008258223534,7.867124513722956,8.34905446972698,8.839083136990666
+local_repeated_v1,100000,available,runtime,GP,8,8,0,0,8,0.0,0.4126699814176441,0.02250631209264509,0.13890748983519183,0.22571403778545923,0.46462432064711867,0.5140688870742571,0.5175648631281119,0.06427103653550148,0.08816225454211235,0.1112909521907568,0.0665000407025218,0.09183362126350403,0.11691614054143429
+local_repeated_v1,100000,available,runtime,Origin,8,8,0,0,8,0.25,0.058768560054757585,0.0012605865272602148,0.0072356517003169425,0.016051019564561925,0.13650658356531623,0.4738306743842754,0.710473581629629,0.03679096698760986,0.04729994107037783,0.05937507376074791,6.902270601131022,7.696683006361127,9.422708069905639
+local_repeated_v1,100000,available,runtime,Piecewise,8,8,0,0,8,0.5,0.06997610030525814,0.00047616037201720827,0.00534883102466675,0.011412501511049972,0.034832402793905926,0.08955032253222675,0.1258411706474039,0.05304149817675352,0.06479108706116676,0.08549983613193035,8.43666645232588,8.840766525827348,9.43745905533433
+local_repeated_v1,100000,available,runtime,Power law,8,8,0,0,8,0.375,0.05075342441635207,0.0017320512677168349,0.015372404236955706,0.016216005708932044,0.2605197667914584,0.46353083512978377,0.5089238402201748,0.03362505231052637,0.03828757908195257,0.04100007936358452,6.781291915103793,7.313504512421787,8.231292013078928
+local_repeated_v1,100000,common,memory,Affine,8,8,0,0,8,0.375,0.4743950493483797,81.43649839743593,361.840024038461,608.7804487179486,0.2622075856400955,0.9784749762966665,0.9906839526536944,0.04568789154291153,0.04871699493378401,0.05145883187651634,5.942604038864374,6.006850092671812,6.024583941325545
+local_repeated_v1,100000,common,memory,GP,8,8,0,0,8,0.125,0.03347797836531155,33.8090277777778,163.22309027777777,321.67708333333337,0.1286261216057378,0.33801583783784916,0.5234733228800271,0.060729566030204296,0.08722504135221243,0.10262499563395977,0.06327102892100811,0.09104127530008554,0.10679196566343307
+local_repeated_v1,100000,common,memory,Origin,8,8,0,0,8,0.0,0.2568239874169213,6775.8142361111095,7125.828124999999,7470.4079861111095,22.276435057937398,24.964591373571658,25.19323752696305,0.03652146551758051,0.04390885587781668,0.04816707223653793,4.939000005833805,5.019246297888458,5.0560832023620605
+local_repeated_v1,100000,common,memory,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,100000,common,memory,Power law,8,8,0,0,8,0.25,0.04477377523947199,34.137133339693264,116.54471471830871,214.33273381188525,0.1104451024017945,0.24634783101596047,0.3487891248199514,0.03270863089710474,0.03423744346946478,0.03537489101290703,4.86239546444267,5.170995369553566,5.20345801487565
+local_repeated_v1,100000,common,runtime,Affine,8,8,0,0,8,0.5,0.14840005529235617,0.003648587157472181,0.010943240417071847,0.015178671286990686,0.08763596531267112,0.1733106925335533,0.21833426871980685,0.046354602091014385,0.05102942232042551,0.05916692316532135,5.977646098472178,6.209057965315878,6.614707875996828
+local_repeated_v1,100000,common,runtime,GP,8,8,0,0,8,0.0,0.06367782942171182,0.04331640876415704,0.2615455926395952,0.4235369832203205,0.8937678858659943,0.9707074654544927,0.9711751333715242,0.0631045550107956,0.08040361572057009,0.09408313781023026,0.06566708907485008,0.08367486298084259,0.09749992750585079
+local_repeated_v1,100000,common,runtime,Origin,8,8,0,0,8,0.0,0.07091855780584008,0.014146260169541663,0.026095100795436213,0.031109427008777807,2.1295539711827947,6.8855525370115185,9.375146568072768,0.03585440572351217,0.03684994298964739,0.03737490624189377,4.9386250320822,5.130921257659793,5.516999866813421
+local_repeated_v1,100000,common,runtime,Piecewise,8,0,8,0,0,,,,,,,,,,,,,,
+local_repeated_v1,100000,common,runtime,Power law,8,8,0,0,8,0.0,0.07691907232134682,0.008629476829574795,0.05867522868612683,0.07275233988734675,0.5687476110034119,0.7061801326315443,0.7222202733442534,0.03297952935099602,0.036307889968156815,0.042082974687218666,4.8758749617263675,5.12508291285485,5.195957841351628
+sha_cloud_profiler_v3,10000,available,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,memory,Origin,90,6,84,0,0,,,33.69756610576922,75.96379206730768,78.1418269230769,0.7586146430090286,6.967553524768236,11.543166585290068,0.03095855936408043,0.03389595076441765,0.034499913454055786,0.03162503708153963,0.03464601468294859,0.03529200330376625
+sha_cloud_profiler_v3,10000,available,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,runtime,Origin,90,29,61,0,0,,,0.001552323282058607,0.10933443268102447,0.1364289522051484,0.1320908617172335,1.153181142525754,1.4845626352651924,0.03470899537205696,0.035849679261446,0.04120892845094204,0.035416800528764725,0.036483025178313255,0.04208390600979328
+sha_cloud_profiler_v3,10000,available,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,available,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,memory,Origin,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,runtime,Origin,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,10000,common,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,available,memory,Affine,90,4,83,3,0,,,10.00259530895693,12.678720238095252,12.800754676870756,8.058185476864015,23.910463304580208,28.078381795196012,0.04312454257160425,0.04369171801954508,0.0439169816672802,0.043729087337851524,0.04436252638697624,0.044625019654631615
+sha_cloud_profiler_v3,50000,available,memory,GP,90,2,83,5,2,0.5,28.7526701211809,4.5404602159365846,5.239396213705724,5.41413021314801,28.000082653408814,49.774053989206045,55.21754682315535,0.05279155448079109,0.053324829787015915,0.05345814861357212,0.05472905468195677,0.0552458455786109,0.05537504330277443
+sha_cloud_profiler_v3,50000,available,memory,Origin,90,23,67,0,0,,,58.5137685643564,459.6815129950497,1593.314163056931,6.323028663252174,372.62319494831223,1139.2947271471335,0.03204098902642727,0.03430820070207119,0.034499913454055786,0.0327499583363533,0.03499160520732403,0.03520888276398182
+sha_cloud_profiler_v3,50000,available,memory,Piecewise,90,0,84,6,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,available,memory,Power law,90,7,83,0,0,,,17.473880337795194,31.385752324589543,36.10780253214519,2.3334968004567394,79.01657741075446,81.80174732946168,0.030375085771083832,0.030792085453867912,0.031167175620794296,0.03095809370279312,0.03146687522530556,0.03179209306836128
+sha_cloud_profiler_v3,50000,available,runtime,Affine,90,29,61,0,0,,,0.0018704602228502565,0.02681672054150955,0.12036644675742636,0.05614230599533129,0.24159106457944254,0.5761203958477145,0.0439169816672802,0.04550032317638397,0.046708155423402786,0.044625019654631615,0.04630805924534798,0.04737498238682747
+sha_cloud_profiler_v3,50000,available,runtime,GP,90,29,61,0,29,0.06896551724137931,0.3263178232241011,0.05395280358845145,0.29710781452999524,0.4715554386791867,0.5795063182575999,0.890293853237677,0.9070474134391554,0.05516689270734787,0.05847453139722347,0.08429191075265408,0.05716690793633461,0.060649449005723,0.08629192598164082
+sha_cloud_profiler_v3,50000,available,runtime,Origin,90,90,0,0,0,,,0.012083935873600068,1.0744050837114334,2.1280756868356328,0.4001508347500715,2.6640194205067163,7.348118107406358,0.03456254489719868,0.03671648446470499,0.04733284004032612,0.035354518331587315,0.03763327840715647,0.048666028305888176
+sha_cloud_profiler_v3,50000,available,runtime,Piecewise,90,18,72,0,0,,,0.012481552796820353,0.04553935892230137,0.05393916698439505,0.10357295780939854,0.1942113560311589,0.24034857892568134,0.04837499000132084,0.050662457942962646,0.05308398976922035,0.04897895269095898,0.05134539678692818,0.05375011824071407
+sha_cloud_profiler_v3,50000,available,runtime,Power law,90,29,61,0,0,,,0.005279116863523892,0.1150374526854092,0.16733343845527837,0.23524143235742512,0.42467822234887675,0.7364861943616425,0.030833063647150993,0.03184950910508633,1.8677921034395695,0.031458912417292595,0.0325910747051239,1.869542058557272
+sha_cloud_profiler_v3,50000,common,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,memory,Origin,90,23,67,0,0,,,150.96793780940598,459.6815129950497,1593.314163056931,11.215254044087509,694.4114537112764,1139.2947271471335,0.03033294342458248,0.03139949403703213,0.032125040888786316,0.030916882678866386,0.03216727636754513,0.03270898014307022
+sha_cloud_profiler_v3,50000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,runtime,Origin,90,90,0,0,0,,,0.01335951317657855,1.0744050837114334,2.1280756868356328,0.47330972439808006,2.670033915388629,7.348118107406358,0.033020973205566406,0.036125071346759796,0.1618328969925642,0.033729011192917824,0.03674998879432678,0.16262498684227467
+sha_cloud_profiler_v3,50000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,50000,common,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,100000,available,memory,Affine,90,13,67,10,0,,,26.7273414533317,207.0606741487017,358.11893009707256,0.6865911451282566,13.351317237493529,515.1432734211817,0.04295818507671356,0.043800054118037224,0.04479079507291317,0.04358310252428055,0.04443335346877575,0.04541594535112381
+sha_cloud_profiler_v3,100000,available,memory,GP,90,13,67,10,13,0.3076923076923077,1.3280576892462281,25.047717365329092,185.79442483894684,248.75609672473377,0.7616452229344907,7.5451124908314915,47.74655309730945,0.05329214036464691,0.055875349789857864,0.05741603672504425,0.055167125537991524,0.057716621086001396,0.05941605195403099
+sha_cloud_profiler_v3,100000,available,memory,Origin,90,34,56,0,0,,,25.675220725353736,218.90065434568427,368.9270247621106,9.355947930156141,212.64543581749422,14979.576923076918,0.03387511242181063,0.03483749460428953,0.16395817510783672,0.034541473723948,0.03546264488250017,0.16470812261104584
+sha_cloud_profiler_v3,100000,available,memory,Piecewise,90,1,83,6,0,,,1.0000401632711302,1.0000401632711302,1.0000401632711302,28.445586866378815,28.445586866378815,28.445586866378815,0.047459034249186516,0.047459034249186516,0.047459034249186516,0.048042042180895805,0.048042042180895805,0.048042042180895805
+sha_cloud_profiler_v3,100000,available,memory,Power law,90,23,67,0,0,,,10.31665018320922,188.41573257915198,416.80215208565534,0.7081672491482038,9.978676594634727,1403.9651438674707,0.030125025659799576,0.03227442502975464,0.03337487578392029,0.03091711550951004,0.03294968046247959,0.03416580148041248
+sha_cloud_profiler_v3,100000,available,runtime,Affine,90,90,0,0,0,,,0.001960314187773038,0.09424923843814023,1.3160887464770359,0.036218366378259814,0.1704682480859319,0.4429342866439254,0.04366645589470863,0.046291551552712924,0.057916855439543724,0.04435400478541851,0.04702920559793711,0.05870801396667957
+sha_cloud_profiler_v3,100000,available,runtime,GP,90,89,0,1,89,0.06741573033707865,0.5248913159918612,0.23089265186927546,0.7792308091577483,1.7535282817557463,0.44573462068886777,0.5247448760420161,0.7428149996193985,0.055042095482349396,0.05954965017735958,0.07200008258223534,0.05716690793633461,0.06144987419247627,0.07445900700986385
+sha_cloud_profiler_v3,100000,available,runtime,Origin,90,90,0,0,0,,,0.005523685059049481,0.36180431463380075,1.415964729650836,0.13214490817402352,0.6410544320471862,1.059868296329725,0.03183307126164436,0.034174416214227676,0.04016607999801636,0.032499898225069046,0.034803757444024086,0.04095816984772682
+sha_cloud_profiler_v3,100000,available,runtime,Piecewise,90,29,61,0,0,,,0.0027034894252068176,0.029651048771698246,0.05340752483982636,0.0229494415159468,0.12634796009691565,0.41735643030134584,0.048042042180895805,0.051425350829958916,0.0552500132471323,0.04866695962846279,0.0520921777933836,0.05595805123448372
+sha_cloud_profiler_v3,100000,available,runtime,Power law,90,90,0,0,0,,,0.0248170108064531,0.2936107377206391,1.449324380529101,0.2194337285479403,0.43454314425455726,0.5305256116274738,0.03075005952268839,0.032553612254559994,0.041624996811151505,0.0314170029014349,0.033250078558921814,0.04233396612107754
+sha_cloud_profiler_v3,100000,common,memory,Affine,90,14,67,9,0,,,19.458654228931906,203.17128217249518,358.11893009707256,0.44359678842694883,12.894686599600293,515.1432734211817,0.042208004742860794,0.04298738203942776,0.04504178650677204,0.04279147833585739,0.04367849323898554,0.04562479443848133
+sha_cloud_profiler_v3,100000,common,memory,GP,90,11,67,12,11,0.09090909090909091,0.6898857288608078,27.210965659995516,198.21364593747512,248.75609672473377,0.6730571686285555,7.895237803017524,95.23637435252118,0.05174987018108368,0.0550001859664917,0.06383308209478855,0.053625088185071945,0.05708308890461922,0.06558303721249104
+sha_cloud_profiler_v3,100000,common,memory,Origin,90,30,60,0,0,,,24.51755709943292,225.67841685104466,368.9270247621106,3.284113075139204,240.1119281451417,14979.576923076918,0.03333296626806259,0.03425478935241699,0.03758398815989494,0.03397895488888025,0.03500895109027624,0.03820890560746193
+sha_cloud_profiler_v3,100000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,100000,common,memory,Power law,90,23,67,0,0,,,10.31665018320922,188.41573257915198,416.80215208565534,0.6962802827456857,9.978676594634727,1403.9651438674707,0.02987496554851532,0.03087497316300869,0.03158301115036011,0.030499882996082306,0.03154180012643337,0.032291049137711525
+sha_cloud_profiler_v3,100000,common,runtime,Affine,90,90,0,0,0,,,0.002130791480189298,0.09424923843814023,1.3160887464770359,0.03705016411606078,0.16994988965816182,0.4429342866439254,0.0434584217146039,0.04505030810832977,0.04916684702038765,0.04410441033542156,0.045679439790546894,0.049833906814455986
+sha_cloud_profiler_v3,100000,common,runtime,GP,90,89,0,1,89,0.07865168539325842,0.5651072598838577,0.23128559578090185,0.7792308091577483,1.7535282817557463,0.43745793445066034,0.5375230676905509,0.7428149996193985,0.05308305844664574,0.05665807984769344,0.06137508898973465,0.05512498319149017,0.05883281119167805,0.06354204379022121
+sha_cloud_profiler_v3,100000,common,runtime,Origin,90,90,0,0,0,,,0.006060607941197331,0.36180431463380075,1.415964729650836,0.114344857092632,0.6066304742753585,1.059868296329725,0.0344584695994854,0.03641704097390175,0.1363751944154501,0.03514543641358614,0.0371292931959033,0.1371251419186592
+sha_cloud_profiler_v3,100000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v3,100000,common,runtime,Power law,90,90,0,0,0,,,0.0077727728829439235,0.2769099795727836,1.449324380529101,0.2194337285479403,0.4088231391661036,0.5091026906989787,0.030229566618800163,0.031687435694038875,0.03991695120930672,0.03091711550951004,0.032420689240098007,0.040499959141016006
+sha_cloud_profiler_v4,10000,available,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,memory,Origin,90,5,85,0,0,,,41.435697115384585,75.69302884615384,82.90384615384615,0.6006873810260182,68.93523241464419,113.49403537638831,0.03095809370279312,0.03204988315701485,0.03224983811378479,0.03158301115036011,0.03289971500635147,0.033082906156778336
+sha_cloud_profiler_v4,10000,available,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,runtime,Origin,90,32,58,0,0,,,0.0010308019871785538,0.09821687158819949,0.14162105842563663,0.17862881119222312,1.1454476737635741,1.2689466462324472,0.035125063732266426,0.03788773901760578,0.04487484693527222,0.035853940062224865,0.038653984665870667,0.045582884922623634
+sha_cloud_profiler_v4,10000,available,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,available,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,memory,Origin,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,runtime,Origin,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,10000,common,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,available,memory,Affine,90,5,84,1,0,,,4.957447562358288,6.751589073129248,7.037069515306129,0.9003238670329058,5.910688445103499,9.130263136429653,0.04400010220706463,0.04450795240700245,0.04470790736377239,0.044667162001132965,0.04514176398515701,0.04537496715784073
+sha_cloud_profiler_v4,50000,available,memory,GP,90,1,84,5,1,1.0,78.43795394559885,18.29216422223847,18.29216422223847,18.29216422223847,33.68916576182049,33.68916576182049,33.68916576182049,0.05487492308020592,0.05487492308020592,0.05487492308020592,0.05674990825355053,0.05674990825355053,0.05674990825355053
+sha_cloud_profiler_v4,50000,available,memory,Origin,90,23,67,0,0,,,73.16469707057257,433.53398824257437,747.3987855816835,8.38943512627723,56.82109175465618,279.71365737707987,0.032125040888786316,0.03492473624646664,0.05324999801814556,0.03287498839199543,0.03559156320989132,0.0552500132471323
+sha_cloud_profiler_v4,50000,available,memory,Piecewise,90,0,85,5,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,available,memory,Power law,90,6,84,0,0,,,17.64174519855375,20.951143169707862,21.143153940791777,2.91607100549584,7.575026983676391,11.901165966846964,0.030895927920937538,0.03177090547978878,0.03183400258421898,0.03162503708153963,0.03245845437049866,0.032499898225069046
+sha_cloud_profiler_v4,50000,available,runtime,Affine,90,32,58,0,0,,,0.004598626282330334,0.020364097400341136,0.10357379583278736,0.057484129766016884,0.19390620441182482,0.34832647352399976,0.044416519813239574,0.04743330646306276,0.05079084075987339,0.045042019337415695,0.04814972635358572,0.05145790055394173
+sha_cloud_profiler_v4,50000,available,runtime,GP,90,32,58,0,32,0.03125,0.311435029592864,0.05704380195958833,0.28713570951235173,0.4801621354989738,0.5812667598013146,0.8933135463252607,0.9124752978295648,0.05495804361999035,0.05895807407796383,0.062125036492943764,0.05689600948244333,0.061125028878450394,0.06437511183321476
+sha_cloud_profiler_v4,50000,available,runtime,Origin,90,90,0,0,0,,,0.012021818406091593,1.0073964405249298,2.309621554327419,0.4104017687863626,2.6144762523948093,5.972310337075392,0.03454205580055714,0.03662451636046172,0.8334158919751644,0.03533344715833664,0.037479540333151824,0.8356249891221523
+sha_cloud_profiler_v4,50000,available,runtime,Piecewise,90,20,70,0,0,,,0.00431086529646732,0.03922567336378117,0.0399945946699172,0.05100298068507495,0.24023150617536637,0.36171267096095505,0.048874993808567524,0.051387911662459373,0.056666089221835136,0.04952040035277605,0.052017043344676495,0.05737505853176117
+sha_cloud_profiler_v4,50000,available,runtime,Power law,90,32,58,0,0,,,0.01206149905138465,0.09691331936242044,0.15476544338074893,0.26930693394237226,0.467128377547192,0.5475957215911929,0.03085401840507984,0.03289517480880022,0.1487908884882927,0.031479401513934135,0.033599953167140484,0.14945794828236103
+sha_cloud_profiler_v4,50000,common,memory,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,memory,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,memory,Origin,90,20,70,0,0,,,187.15595993193074,449.06236076732705,747.3987855816835,15.717598548088963,49.84833300784018,279.71365737707987,0.030458439141511917,0.03299994859844447,0.03687501884996891,0.031104078516364098,0.033620884642004974,0.03779097460210323
+sha_cloud_profiler_v4,50000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,memory,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,runtime,Affine,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,runtime,GP,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,runtime,Origin,90,90,0,0,0,,,0.014282591701295937,1.0073964405249298,2.309621554327419,0.49852195364348584,2.6144762523948093,5.972310337075392,0.03320840187370777,0.0359745929017663,0.043459003791213036,0.03400002606213093,0.036645750515162945,0.04483410157263279
+sha_cloud_profiler_v4,50000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,50000,common,runtime,Power law,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,100000,available,memory,Affine,90,11,67,12,0,,,17.554509508206756,177.19183017669036,189.39179821472317,0.335400158813293,0.8658683872304515,0.9683675703699934,0.04324992187321186,0.04433305002748966,0.04600011743605137,0.04383292980492115,0.045000109821558,0.046666013076901436
+sha_cloud_profiler_v4,100000,available,memory,GP,90,14,67,9,14,0.42857142857142855,2.799826585624893,12.338022626056965,190.57588395840224,205.5723017153137,0.8386182781494722,23.9189234808101,344.36039926089546,0.05456304643303156,0.057745655067265034,0.057958997786045074,0.05650043021887541,0.059691304340958595,0.060042133554816246
+sha_cloud_profiler_v4,100000,available,memory,Origin,90,35,55,0,0,,,26.25111023531221,177.3731425182252,229.9702524038461,2.505422644504617,802.0127165014319,11881.211538461537,0.03424985334277153,0.03785858862102032,0.04179193638265133,0.03491598181426525,0.038491515442728996,0.0427919439971447
+sha_cloud_profiler_v4,100000,available,memory,Piecewise,90,0,84,6,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,100000,available,memory,Power law,90,23,67,0,0,,,7.087352774529393,150.28049973884654,193.52402683595574,0.6172155923576237,0.9440403280591606,43.43943357649006,0.030542025342583656,0.03170836716890335,0.03687501884996891,0.031125033274292946,0.032458314672112465,0.03870902583003044
+sha_cloud_profiler_v4,100000,available,runtime,Affine,90,90,0,0,0,,,0.0017172834225290257,0.10156334789239937,1.2801510444969963,0.031819595589460264,0.1659248282086098,0.36060241356188677,0.043791020289063454,0.04860768094658852,0.07308297790586948,0.04449998959898949,0.049357651732862,0.0740408431738615
+sha_cloud_profiler_v4,100000,available,runtime,GP,90,89,0,1,89,0.056179775280898875,0.4952322603261835,0.23458327191360984,0.7172235749087449,2.226997487718795,0.4275984818287337,0.5206331813516268,0.6422968852613562,0.05487492308020592,0.05989205092191696,0.32970798201859,0.05687493830919266,0.06201723590493202,0.3330421168357134
+sha_cloud_profiler_v4,100000,available,runtime,Origin,90,90,0,0,0,,,0.0061568835912582665,0.37295917479837415,1.3780462797819757,0.15686763745526672,0.6581655482345734,1.0286116569331032,0.0320834806188941,0.03475889097899199,0.1646659802645445,0.03275007475167513,0.035479525104165084,0.1654159277677536
+sha_cloud_profiler_v4,100000,available,runtime,Piecewise,90,32,58,0,0,,,0.002003028943898727,0.03355901977917937,0.047190757187094756,0.038824110434283035,0.1473960532499966,0.30376354556349067,0.04833354614675045,0.052841613069176674,0.0539170578122139,0.048958463594317436,0.053625297732651234,0.054625095799565315
+sha_cloud_profiler_v4,100000,available,runtime,Power law,90,90,0,0,0,,,0.016422745380604564,0.28004286231033976,1.363112843399918,0.21309652784173416,0.40254335761669463,0.5210711019460004,0.030687428079545498,0.034133018925786025,0.10420801118016243,0.03137486055493355,0.03480417653918267,0.10533304885029793
+sha_cloud_profiler_v4,100000,common,memory,Affine,90,10,70,10,0,,,26.729881664165834,178.41182698049363,189.39179821472317,0.3823374361493388,0.8761183055444056,0.9683675703699934,0.042104627937078476,0.043370737694203854,0.04445808008313179,0.04268751945346594,0.044036959297955036,0.04512513987720013
+sha_cloud_profiler_v4,100000,common,memory,GP,90,9,70,11,9,0.1111111111111111,0.5660241660159929,34.045101306006245,198.79400925565807,205.5723017153137,0.9011064497192697,53.279252524166715,133.62667313135807,0.0524579081684351,0.055566662922501564,0.0563331414014101,0.05437503568828106,0.05772458389401436,0.05829101428389549
+sha_cloud_profiler_v4,100000,common,memory,Origin,90,30,60,0,0,,,26.925404291618605,181.86274038461534,229.9702524038461,1.541693945132571,981.2939069858712,11881.211538461537,0.033250078558921814,0.03415425308048725,0.03574998117983341,0.0338749960064888,0.03476203419268131,0.03645801916718483
+sha_cloud_profiler_v4,100000,common,memory,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,100000,common,memory,Power law,90,20,70,0,0,,,16.99676988897547,164.70670378560627,193.52402683595574,0.7015967343446705,0.9768685687180665,8.685646629158517,0.029812566936016083,0.03128324169665575,0.0341248232871294,0.030437600798904896,0.032062712125480175,0.03487500362098217
+sha_cloud_profiler_v4,100000,common,runtime,Affine,90,90,0,0,0,,,0.0018837630313609521,0.10156334789239937,1.2801510444969963,0.030265124254319847,0.1659248282086098,0.36060241356188677,0.04335446283221245,0.046254554763436324,0.05020899698138237,0.043979380279779434,0.04696678370237351,0.050916802138090134
+sha_cloud_profiler_v4,100000,common,runtime,GP,90,89,0,1,89,0.07865168539325842,0.5638821426353686,0.23458327191360984,0.7172235749087449,2.226997487718795,0.44088991269835126,0.5339529938774226,0.6422968852613562,0.053042080253362656,0.056458404287695885,0.06054108962416649,0.05504116415977478,0.05844985134899616,0.06270804442465305
+sha_cloud_profiler_v4,100000,common,runtime,Origin,90,90,0,0,0,,,0.004876326492473777,0.37295917479837415,1.3780462797819757,0.12851990175924607,0.640633050792476,1.0286116569331032,0.03433343954384327,0.037249899469316006,0.04345807246863842,0.03502052277326584,0.03795821685343981,0.04429090768098831
+sha_cloud_profiler_v4,100000,common,runtime,Piecewise,90,0,90,0,0,,,,,,,,,,,,,,
+sha_cloud_profiler_v4,100000,common,runtime,Power law,90,90,0,0,0,,,0.008149007213713172,0.27406045595914236,1.363112843399918,0.2012130097914255,0.37308502692435774,0.505708588181759,0.030375085771083832,0.03230448346585035,0.035458942875266075,0.030979514122009277,0.032970705069601536,0.03612483851611614

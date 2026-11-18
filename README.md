@@ -240,6 +240,8 @@ Local volatility exposes Delta and sensitivities to `a0`, `a1`, `a2`, `b1` and `
 
 ## Testing and reproducibility
 
+The [surrogate reliability study](SURROGATE_EXPERIMENT_RESULTS.md) compares five fixed-setting models across historical cloud data and repeated local measurements. Run `python experiments/evaluate_surrogate_reliability.py` to regenerate its tables and plots from committed observations. Affine runtime fits are promising, but memory quality and false Pareto eliminations prevent a reliability claim; see the report for limitations and reproduction commands.
+
 ```bash
 python -m pytest --collect-only -q
 python -m pytest -q

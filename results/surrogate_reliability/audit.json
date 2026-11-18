@@ -1,0 +1,86 @@
+{
+  "database_rows": 1969,
+  "database_sha256": "0085b0d1756c14153d4efe3b25ac685b7cc7e94eff232d07672d766a8ba58e51",
+  "experiment_type": {
+    "None": 10,
+    "european_ad_analysis": 15,
+    "european_baseline": 5,
+    "european_scalability": 15,
+    "grid_search_full": 441,
+    "lv_ad_m_scaling": 18,
+    "lv_ad_n_scaling": 15,
+    "lv_engine_scalability": 24,
+    "lv_memory_pressure": 23,
+    "lv_n_scaling": 15,
+    "lv_smoke_test": 6,
+    "lv_stress_limit": 5,
+    "lv_surface_sensitivity": 9,
+    "lv_thread_strong": 9,
+    "lv_thread_weak": 9,
+    "lv_timing_stability": 4,
+    "probe_run": 72,
+    "profiler_selected": 579,
+    "sha_probe": 671,
+    "thread_scalability_strong": 12,
+    "thread_scalability_weak": 12
+  },
+  "workload_type": {
+    "asian": 508,
+    "european": 708,
+    "european_local_vol": 753
+  },
+  "engine": {
+    "cpp": 182,
+    "cpu": 403,
+    "jax": 1234,
+    "rust": 150
+  },
+  "ad_mode": {
+    "forward": 378,
+    "none": 1209,
+    "reverse": 382
+  },
+  "instance_type": {
+    "None": 326,
+    "c2d-standard-4": 233,
+    "e2-standard-4": 299,
+    "e2-standard-8": 346,
+    "n2-standard-4": 247,
+    "n2d-standard-4": 235,
+    "t2d-standard-4": 283
+  },
+  "status": {
+    "completed": 1966,
+    "pending": 2,
+    "running": 1
+  },
+  "git_commit_hash": {
+    "0a28398": 64,
+    "0ea91bf": 12,
+    "13789b8": 1021,
+    "93d038d": 388,
+    "None": 262,
+    "c692c00": 126,
+    "f68fe02": 96
+  },
+  "M": {
+    "1000": 565,
+    "10000": 360,
+    "100000": 377,
+    "1000000": 2,
+    "20000": 2,
+    "200000": 5,
+    "25000": 90,
+    "250000": 18,
+    "40000": 2,
+    "5000": 137,
+    "50000": 394,
+    "500000": 7,
+    "None": 10
+  },
+  "guarded_csv": "Separate 120-row observation pool; lacks full fixed-parameter/provenance fields; not pooled.",
+  "selected_rows": 1078,
+  "unique_observations": 924,
+  "duplicate_decision_rows_removed": 154,
+  "repetition_counts": "Not stored per row. Driver defaults are not evidence of actual invocation counts."
+}

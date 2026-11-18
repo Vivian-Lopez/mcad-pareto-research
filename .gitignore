@@ -118,3 +118,5 @@ htmlcov/
 # results/*.json
 # benchmark_run_*.json
 # benchmark_results.json
+# Full surrogate case table is reproducible from compact committed observations.
+results/surrogate_reliability/predictions.csv

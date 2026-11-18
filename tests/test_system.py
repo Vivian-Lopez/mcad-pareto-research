@@ -304,14 +304,24 @@ class TestBenchmarkDB:
 
 # ── Layer 5: API ──────────────────────────────────────────────────────────
 
-from benchmarking.api.server import app as flask_app
+# Import the API against a temporary DB and suppress its background worker.
+# Importing it normally consumes pending rows in the real research database.
+from unittest.mock import patch
+_api_directory = tempfile.TemporaryDirectory(prefix="mcad-api-test-")
+with patch(
+    "benchmarking.storage.database.BenchmarkDB",
+    return_value=BenchmarkDB(Path(_api_directory.name) / "api.db"),
+), patch("threading.Thread.start"):
+    from benchmarking.api.server import app as flask_app
 
 
 class TestAPI:
     """Flask endpoint contracts."""
 
     @pytest.fixture()
-    def client(self):
+    def client(self, tmp_path, monkeypatch):
+        import benchmarking.api.server as server
+        monkeypatch.setattr(server, "db", BenchmarkDB(tmp_path / "api-test.db"))
         flask_app.config["TESTING"] = True
         with flask_app.test_client() as c:
             yield c
