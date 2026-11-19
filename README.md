@@ -4,7 +4,21 @@
 
 Industrial collaboration: **HSBC Quant Equity Derivatives** · Supervisor: William Knottenbelt
 
-A research framework for measuring how simulation engines, automatic differentiation (AD), parallelism and cloud configurations affect the runtime and estimated cost of Monte Carlo option pricing. Implemented in Python, C++ and Rust, with JAX/XLA for differentiable simulation, it combines numerical validation, repeatable experiments and cost-aware configuration selection. The problem matters when many simulated paths and price sensitivities must be computed within limited time, memory and compute budgets.
+A research and software engineering project exploring **how to make Monte Carlo option pricing faster and more cost-effective**. The framework compares Python, JAX, C++ and Rust implementations, measuring runtime, numerical accuracy, automatic differentiation (AD) overhead and estimated cloud costs through repeatable experiments.
+
+**[View the deployed research dashboard →](https://mcad-pareto-research.pages.dev/#summary)**
+
+Explore the research through a frontend presenting historical benchmark results, engine comparisons, scaling experiments and cloud measurements.
+
+## Project at a glance
+
+**My contribution:** Designed the modular system architecture and shared benchmarking interfaces, guided framework development, and evaluated performance and cost optimisation strategies. The work spans numerical computing, native-language integration, cloud experimentation and data analysis.
+
+**Key result:** Selected **24 instead of 48 full-scale benchmark evaluations (50% fewer)** in the primary Google Cloud experiment while retaining all observed optimal runtime/cost trade-offs. Results varied across other cloud configurations.
+
+**Tech stack:** Python · C++ · Rust · JAX/XLA · OpenMP · Google Cloud · SQLite · Flask · React · TypeScript
+
+**Explore:** [Live dashboard](https://mcad-pareto-research.pages.dev/#summary) · [Architecture](#architecture-and-technology-stack) · [Research findings](#selected-research-findings) · [Full research report](Final_Year_Project_Report/main.pdf)
 
 ## Implementation highlights
 
@@ -15,23 +29,6 @@ A research framework for measuring how simulation engines, automatic differentia
 - Flask API and React/TypeScript dashboard for submitting runs, comparing results and exploring history; automated tests cover the core pipeline and profiler policies.
 
 Native engines require optional builds. AD support varies by engine; Rust local-volatility prices require further validation. CUDA is an optional experimental path. See [engine support](#engines) and [limitations](#research-report-and-limitations).
-
-## Interactive portfolio demo
-
-The frontend can explore a committed snapshot of **189 historical measured runs**
-without Flask, Python or SQLite. It includes matched engine/AD comparisons,
-workload scaling, a benchmark matrix, historical cloud-cost estimates and run
-details. It never executes or simulates new benchmark measurements.
-
-```sh
-cd frontend
-npm ci
-npm run dev:demo
-```
-
-`npm run dev` retains the original live API mode; production builds default to the
-recorded demo. See [DEPLOYMENT.md](DEPLOYMENT.md) for the exact free Cloudflare Pages
-setup, verification commands, data provenance and snapshot limitations.
 
 ## Selected research findings
 
@@ -256,8 +253,6 @@ European GBM and Asian options expose Delta (∂P/∂S₀), Vega (∂P/∂σ) an
 Local volatility exposes Delta and sensitivities to `a0`, `a1`, `a2`, `b1` and `sigma_min`. Reverse mode uses one `jax.grad` call for all target arguments; forward mode uses one `jax.jvp` per input direction. The measured AD runtime includes pricing and sensitivity computation, with a separately timed no-AD baseline for the overhead ratio.
 
 ## Testing and reproducibility
-
-The [surrogate reliability study](SURROGATE_EXPERIMENT_RESULTS.md) compares five fixed-setting models across historical cloud data and repeated local measurements. Run `python experiments/evaluate_surrogate_reliability.py` to regenerate its tables and plots from committed observations. Affine runtime fits are promising, but memory quality and false Pareto eliminations prevent a reliability claim; see the report for limitations and reproduction commands.
 
 ```bash
 python -m pytest --collect-only -q
