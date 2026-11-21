@@ -44,6 +44,8 @@ The later guarded local-volatility study separates price-only and AD-required ta
 
 ## Architecture and technology stack
 
+See the [detailed design and technical review](docs/design.md) for implementation contracts, numerical methods, measurement semantics, deployment boundaries, and prioritized engineering findings.
+
 Configuration → engine → benchmark runner → result → storage, with experiment drivers coordinating sweeps and the API serving the dashboard. Engine interfaces separate numerical kernels from timing and persistence; the guarded profiler separates candidates, objectives, guards, execution and reporting.
 
 ```text
