@@ -6,6 +6,18 @@ The independently maintained original thesis repository is configured as the `up
 
 Today, a workload configuration selects an engine, the Python runner measures it, and experiment drivers or the Flask API persist results in SQLite. The API starts a local polling thread. Reading a pending row and marking it running are separate operations, so two processes can execute the same row. The native C++17/OpenMP component is a pricing engine called from Python. Existing GCP scripts orchestrate experiment campaigns. [Measurement protocol](design.md#benchmark-measurement-protocol) · [API lifecycle](design.md#api-and-job-lifecycle) · [Native build](../benchmarking/cpp/setup.py) · [Cloud profiler](cloud_profiler.md)
 
+## Extension ownership
+
+Put new extension-specific implementation, experiments, tests and build configuration under the corresponding extension directory by default. Extensions may call shared thesis code. The thesis framework must build, run and pass its own tests without importing, linking to or installing an extension. Keep study-specific dependencies with the study.
+
+| Directory | Owns |
+| --- | --- |
+| [distributed_runner](../extensions/distributed_runner/README.md) | Distributed coordination and worker execution. The C++17 pricing backend remains part of the thesis framework. |
+| [adaptive_benchmarking](../extensions/adaptive_benchmarking/README.md) | New selection policies and their evaluation against existing thesis baselines. |
+| [runtime_prediction](../extensions/runtime_prediction/README.md) | Prediction models, uncertainty calibration and study-specific evaluation. Its ownership map covers earlier implementations in `benchmarking/analysis/` and `experiments/`. |
+
+Existing commands and evidence retain their published paths so previous campaigns and analyses can be reproduced. [Directory decision](decisions/0001-extension-boundaries.md)
+
 ## C++20 distributed benchmarking runner — intended design
 
 Workers pull independent benchmark jobs from a coordinator. The database is authoritative for queue state, attempt ownership and accepted results. A restarted coordinator must be able to resume from persisted state.

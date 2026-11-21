@@ -10,6 +10,16 @@ A research and software engineering project exploring **how to make Monte Carlo 
 
 Explore the research through a frontend presenting historical benchmark results, engine comparisons, scaling experiments and cloud measurements.
 
+## Research monorepo
+
+The original thesis framework provides the workloads, engines, measurement protocol and persistence in `benchmarking/`. Extensions may use these components. The framework must build and run independently of the extensions. By default, put new extension-specific code, experiments and tests in the directory for that study.
+
+| Extension | Current work |
+| --- | --- |
+| [Distributed C++ runner](extensions/distributed_runner/README.md) | Design for C++20 workers that claim benchmark jobs and return results. |
+| [Adaptive benchmarking](extensions/adaptive_benchmarking/README.md) | Planned sequential benchmark selection, with thesis successive-halving policies as baselines. |
+| [Uncertainty-aware runtime prediction](extensions/runtime_prediction/README.md) | Offline surrogate studies, held-out predictions and interval coverage. The extension guide identifies the existing code and datasets at their historical paths. |
+
 ## Project at a glance
 
 **My contribution:** Designed the modular system architecture and shared benchmarking interfaces, guided framework development, and evaluated performance and cost optimisation strategies. The work spans numerical computing, native-language integration, cloud experimentation and data analysis.
@@ -60,10 +70,11 @@ benchmarking/
 ├── analysis/      # Runtime/cost Pareto analysis
 ├── profiling/guarded_sha/  # Modular local-volatility selection policies
 └── api/           # Flask endpoints + sequential background worker
-experiments/       # Baseline, AD, scalability, local-volatility and profiler CLIs
+extensions/        # New work for the three research extensions
+experiments/       # Existing thesis and runtime-prediction experiment CLIs
 scripts/           # GCP VM orchestration and SQLite merging
 frontend/          # React, TypeScript, Vite, Material UI, Recharts
-results/           # Committed CSV/JSON/Markdown evidence; generated DBs
+results/           # Tracked benchmark database, observations and study outputs
 Final_Year_Project_Report/  # Report PDF, LaTeX sources, tables and figures
 tests/             # System, AD and guarded-profiler tests
 ```
@@ -72,11 +83,11 @@ The existing [Mermaid class diagram source](mermaid_system_diagram.txt) illustra
 
 ## Quick start
 
-Use Python 3.10+ and run commands from the repository root. The frontend additionally requires Node.js/npm; native engines have separate toolchain requirements.
+Use Python 3.10+ and run commands from the repository root. Use a disposable clone for the example below because the baseline driver writes to the tracked benchmark database. The frontend additionally requires Node.js/npm; native engines have separate toolchain requirements.
 
 ```bash
-git clone https://github.com/Vivian-Lopez/Monte-Carlo-and-Automatic-Differentiation-Systematic-Benchmarking-Framework.git
-cd Monte-Carlo-and-Automatic-Differentiation-Systematic-Benchmarking-Framework
+git clone https://github.com/Vivian-Lopez/mcad-pareto-research.git
+cd mcad-pareto-research
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
 python -m pip install -r requirements.txt
@@ -144,7 +155,7 @@ The API uses a single sequential daemon worker. Its engine registry includes Num
 
 ## Querying results
 
-The standard experiment drivers and API write to `results/benchmarks.db` (created on first use). Committed CSV exports are available in `results/`; the historical database is not checked in. The guarded local-volatility profiler writes separate CSV, JSON and Markdown artefacts.
+The monorepo tracks the historical database at `results/benchmarks.db` alongside the CSV exports. The standard experiment drivers and Flask worker use that path by default. Run write-producing examples and API tests in a disposable copy to preserve the archive. The guarded local-volatility profiler writes separate CSV, JSON and Markdown artefacts. [Verification notes](docs/design.md#verification-and-practical-limits)
 
 ```bash
 sqlite3 results/benchmarks.db "
