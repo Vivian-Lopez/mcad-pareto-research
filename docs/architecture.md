@@ -20,17 +20,26 @@ Existing commands and evidence retain their published paths so previous campaign
 
 ## C++20 distributed benchmarking runner — intended design
 
-Workers pull independent benchmark jobs from a coordinator. The database is authoritative for queue state, attempt ownership and accepted results. A restarted coordinator must be able to resume from persisted state.
+**Agreed v1 scope.** A CLI submits a benchmark job to one coordinator, which persists it as Pending in a durable database-backed queue. Independent workers pull jobs from the coordinator, execute the requested benchmark and submit results to the coordinator for persistence. The database is authoritative for job status, attempt ownership and accepted results. A restarted coordinator resumes from those records. Scheduling stays simple. Automatic scaling, profiler-based scheduling and coordinator failover are deferred.
 
-| Operation | Intended guarantee |
+### Job lifecycle and guarantees
+
+| Job transition | What the coordinator must guarantee |
 | --- | --- |
-| Claim | Atomically assign an eligible job to one worker, persist a fresh attempt identifier and lease expiry, and return that attempt to its owner. Concurrent claims for the same job produce one active owner. |
-| Recover | A lease bounds ownership and an execution deadline bounds how long an attempt may run. After expiry, the coordinator can recover the job and issue a new attempt. A previous worker may still be computing or have a result in flight. |
-| Accept | Validate the current attempt and commit the result and terminal job state in one transaction. Accept at most one result per logical job. Replaying an accepted submission after a lost acknowledgement returns the recorded outcome. A superseded attempt cannot replace it. |
-| Fail | Classify failures by cause. Infrastructure failures are eligible for retry under a bounded policy. Record deterministic job failures and their diagnostics so the same invalid input does not consume repeated attempts. |
-| Measure | Record warmup policy, timed repetitions, seed, execution configuration, environment and source revision. Measure benchmark runtime separately from queue delay and end-to-end attempt duration. Account for failed and retried work when estimating total cost, and retain the units and source of the rate. |
+| Pending → Running | In one transaction, select an eligible pending job, mark it running and record its worker ID, fresh attempt ID, lease expiry and execution deadline. Return the claim after commit. Two workers contending for the same job can acquire at most one active claim. |
+| Running → Pending | On a recoverable failure, expired lease or missed deadline, release the affected attempt and requeue the job if retries remain. Check the attempt and recovery condition atomically so a delayed failure or expiry check cannot undo a newer claim or renewal. |
+| Running → Completed | In one transaction, check result eligibility, persist the result with its producing attempt ID, mark the job completed and clear active ownership. Accept at most one result per job. A replay after a lost acknowledgement returns the recorded outcome. Competing submissions cannot overwrite the winner. |
+| Running → Failed | Record diagnostics and end the job on a terminal error or when the retry budget is exhausted. Persist retry accounting so repeated crashes, including coordinator restarts between retries, cannot reset the budget. |
 
-**Open choices.** Queue database and transaction guarantees, worker transport, logical job identity, the interface to existing thesis workloads, lease renewal and clock authority, deadline enforcement, and retry limits. The thesis workload hash covers serialized workload parameters only. Engine, AD mode and thread settings can change an execution while leaving that hash identical. [Configuration implementation](../benchmarking/core/config.py)
+A heartbeat renews only the current, unexpired attempt's lease. A separate execution deadline bounds the attempt even if heartbeats continue. Ownership can expire while a disconnected worker is still computing. The deadline therefore needs enforcement at the worker as well as a recovery decision at the coordinator. [Attempt identity decision](decisions/0002-runner-attempt-ownership.md)
+
+**Measurement.** Use the thesis measurement protocol. Record warmup policy, timed repetitions, seed, execution configuration, environment and source revision for the producing attempt. Report benchmark runtime separately from queue delay and end-to-end attempt duration. Overlapping executions on shared hardware can distort timed samples even if just one result is accepted. Account for failed and retried work in total cost estimates, with the units and source of the rate. [Measurement protocol](design.md#benchmark-measurement-protocol)
+
+### Open decisions
+
+We favour the simplest correct v1. **First valid result wins** is a candidate, including a valid result from an earlier attempt that lost ownership. **Current-attempt-only acceptance** is the alternative. Both must preserve atomic completion, terminal job states and replay safety. One unresolved lifecycle case is a valid late result received while the job is Pending between attempts. Accepting it then would add Pending → Completed to the table above. [Acceptance trade-offs and failure scenarios](../extensions/distributed_runner/README.md#result-acceptance-under-review)
+
+Storage engine and transaction primitives, worker transport and workload interface, job identity across CLI submissions, heartbeat interval and lease duration, clock authority, deadline enforcement, and retry limits remain open. The thesis workload hash covers serialized workload parameters only. Changes to engine, AD mode or thread settings can leave it identical. [Configuration implementation](../benchmarking/core/config.py)
 
 ## Other extensions
 
