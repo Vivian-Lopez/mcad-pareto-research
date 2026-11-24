@@ -20,6 +20,8 @@ Existing commands and evidence retain their published paths so previous campaign
 
 ## C++20 distributed benchmarking runner — intended design
 
+**MVP 1.** The CLI submits each configuration separately and prints the ID returned by the coordinator. The next increment will connect an in-memory queue and one fake-benchmark worker. [CLI integration](../extensions/distributed_runner/README.md#source-and-integration) · [Submission identity decision](decisions/0003-runner-submission-identity.md)
+
 **Agreed v1 scope.** A CLI submits a benchmark job to one coordinator, which persists it as Pending in a durable database-backed queue. Independent workers pull jobs from the coordinator, execute the requested benchmark and submit results to the coordinator for persistence. The database is authoritative for job status, attempt ownership and accepted results. A restarted coordinator resumes from those records. Scheduling stays simple. Automatic scaling, profiler-based scheduling and coordinator failover are deferred.
 
 ### Job lifecycle and guarantees
@@ -39,7 +41,7 @@ A heartbeat renews only the current, unexpired attempt's lease. A separate execu
 
 We favour the simplest correct v1. **First valid result wins** is a candidate, including a valid result from an earlier attempt that lost ownership. **Current-attempt-only acceptance** is the alternative. Both must preserve atomic completion, terminal job states and replay safety. One unresolved lifecycle case is a valid late result received while the job is Pending between attempts. Accepting it then would add Pending → Completed to the table above. [Acceptance trade-offs and failure scenarios](../extensions/distributed_runner/README.md#result-acceptance-under-review)
 
-Storage engine and transaction primitives, worker transport and workload interface, job identity across CLI submissions, heartbeat interval and lease duration, clock authority, deadline enforcement, and retry limits remain open. The thesis workload hash covers serialized workload parameters only. Changes to engine, AD mode or thread settings can leave it identical. [Configuration implementation](../benchmarking/core/config.py)
+Storage engine and transaction primitives, worker transport and workload interface, heartbeat interval and lease duration, clock authority, deadline enforcement, and retry limits remain open. The thesis workload hash covers serialized workload parameters only. Changes to engine, AD mode or thread settings can leave it identical. [Configuration implementation](../benchmarking/core/config.py)
 
 ## Other extensions
 

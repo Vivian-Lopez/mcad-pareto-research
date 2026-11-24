@@ -6,6 +6,7 @@ Record consequential architectural decisions so their rationale and trade-offs r
 
 - [0001 — Extension boundaries and historical paths](0001-extension-boundaries.md) — Accepted
 - [0002 — Scope runner ownership to an execution attempt](0002-runner-attempt-ownership.md) — Accepted for the runner design
+- [0003 — Assign a job ID per submission](0003-runner-submission-identity.md) — Accepted for the runner CLI
 
 ## When to add a record
 
